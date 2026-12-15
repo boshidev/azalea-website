@@ -1,0 +1,9 @@
+Dopo che hai inizializzato la cartella
+e configurato local username e email:
+
+git remote set-url origin https://github.com/boshidev/azalea-website.git
+git remote -v
+git config --local credential.useHttpPath true
+git config --local credential.useHttpPath
+
+E poi sincronizza da vs code
