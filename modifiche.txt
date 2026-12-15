@@ -1,0 +1,17 @@
+Ok, la base del progetto del sito è stata creata partendo dal file prompt-originale.md.
+Voglio ora che mi crei una copia (tipo index-v2.html) e che vi apporti
+le seguenti modifiche:
+
+- La sezioni esperienze/recensioni deve contenere una slideshow delle foto nella cartella "foto"
+- la sezione percorsi vip deve essere coerente con quanto contenuto nel pdf. Il contenuto
+del pdf puoi trovarlo nel file 'trascrizione-percorsi-vip.txt'
+- per il testo nella sezione che parla di cos'è l'ipnosi, usa il testo contenuto nel file "ipnosi.txt"
+- per l'immagine della copertina del libro usa il file "libro-ipnosi-karma-azalea"
+- per i video dovresti inserire i seguenti (e adatta anche il testo descrittivo di conseguenza):
+    - https://youtu.be/I4j4FDOASRE?si=iF6AbJLkAdoafY43
+    - https://youtu.be/vnTVqug9nS4?si=nWeyDPurUyMXxyt9
+    - https://www.youtube.com/watch?v=eTz2kZvNmsE
+    - https://www.youtube.com/watch?v=4heckloX1Q0
+    - https://www.youtube.com/watch?v=olcJ1dcTiPM
+
+Fammi infine sapere se il form presente nel sito richiede un backend oppure no (il sito deve essere statico)
