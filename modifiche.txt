@@ -15,3 +15,14 @@ del pdf puoi trovarlo nel file 'trascrizione-percorsi-vip.txt'
     - https://www.youtube.com/watch?v=olcJ1dcTiPM
 
 Fammi infine sapere se il form presente nel sito richiede un backend oppure no (il sito deve essere statico)
+
+=======================================================================
+File index-v2.html. Apporta le seguenti modifiche:
+- form del messaggio:
+    1) nel campo 'interesse' togli le opzioni 'online' e 'presenza',
+    sono cose che si possono decidere poi chattando con messaggio
+    2) non è detto che tutti gli utenti abbiano un'app per inviare l'email (oppure
+    la inviano da computer). Dai quindi la possibilità di nuovo di conttatarmi direttamente
+    su whatsapp o tramite email, anche senza form
+- nella privacy policy elimina la sezione Note. Elimina sezioni simili anche da altre parti, se dovessero esserci.
+- elimina riferimenti alla 'mediumità': è una parola che non esiste

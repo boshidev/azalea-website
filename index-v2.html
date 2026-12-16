@@ -246,6 +246,11 @@ header.site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(1
 .contact-form.is-hidden,.form-success.is-visible{display:none}
 .form-success.is-visible{display:block}
 .form-foot-note{color:var(--muted);font-size:.84rem;margin-top:16px;text-align:center}
+.direct-contact{margin-top:18px;padding:16px;border:1px solid rgba(212,180,106,.42);background:rgba(212,180,106,.08);border-radius:var(--radius-sm);text-align:center}
+.direct-contact p{color:var(--gold-soft);font-size:.9rem;margin:0 0 12px;font-weight:600}
+.direct-contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.direct-contact-links .btn{padding:11px 20px;font-size:.92rem}
+.direct-contact-links svg{width:18px;height:18px;flex:none}
 
 footer.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:56px 0 34px;margin-top:40px}
 .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;margin-bottom:40px}
@@ -666,7 +671,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
       <div class="video-grid">
         <article class="video-item reveal">
           <a class="yt-facade" href="https://www.youtube.com/watch?v=I4j4FDOASRE" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Si è coscienti in ipnosi?">
-            <img class="yt-thumb" src="https://i.ytimg.com/vi/I4j4FDOASRE/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
+            <img class="yt-thumb" src="assets/video/yt-I4j4FDOASRE.jpg" alt="" loading="lazy" width="480" height="360" />
             <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M60 40l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M250 130l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M280 30l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".5"/></g></svg>
             <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
           </a>
@@ -675,7 +680,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
         </article>
         <article class="video-item reveal">
           <a class="yt-facade" href="https://www.youtube.com/watch?v=vnTVqug9nS4" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Ipnosi online o in presenza">
-            <img class="yt-thumb" src="https://i.ytimg.com/vi/vnTVqug9nS4/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
+            <img class="yt-thumb" src="assets/video/yt-vnTVqug9nS4.jpg" alt="" loading="lazy" width="480" height="360" />
             <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M100 25l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M220 150l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M40 140l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
             <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
           </a>
@@ -684,7 +689,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
         </article>
         <article class="video-item reveal">
           <a class="yt-facade" href="https://www.youtube.com/watch?v=eTz2kZvNmsE" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Scopri chi eri in una vita passata con l'ipnosi regressiva">
-            <img class="yt-thumb" src="https://i.ytimg.com/vi/eTz2kZvNmsE/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
+            <img class="yt-thumb" src="assets/video/yt-eTz2kZvNmsE.jpg" alt="" loading="lazy" width="480" height="360" />
             <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M160 30l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M60 150l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M290 100l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
             <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
           </a>
@@ -693,16 +698,16 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
         </article>
         <article class="video-item reveal">
           <a class="yt-facade" href="https://www.youtube.com/watch?v=4heckloX1Q0" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: La mia intervista a Radio Prima Rete">
-            <img class="yt-thumb" src="https://i.ytimg.com/vi/4heckloX1Q0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
+            <img class="yt-thumb" src="assets/video/yt-4heckloX1Q0.jpg" alt="" loading="lazy" width="480" height="360" />
             <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M50 60l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M240 40l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M150 150l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
             <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
           </a>
           <h3>Intervista a Radio Prima Rete</h3>
-          <p>La mia intervista in radio: ipnosi, mediumità e storie dalla mia esperienza.</p>
+          <p>La mia intervista in radio: ipnosi, tarocchi e storie dalla mia esperienza.</p>
         </article>
         <article class="video-item reveal">
           <a class="yt-facade" href="https://www.youtube.com/watch?v=olcJ1dcTiPM" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Ipnosi e Karma a Story Time — intervista completa">
-            <img class="yt-thumb" src="https://i.ytimg.com/vi/olcJ1dcTiPM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" />
+            <img class="yt-thumb" src="assets/video/yt-olcJ1dcTiPM.jpg" alt="" loading="lazy" width="480" height="360" />
             <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M90 120l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M270 60l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M30 30l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
             <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
           </a>
@@ -866,8 +871,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
               <label for="f-topic">Interesse</label>
               <select id="f-topic" name="topic">
                 <option value="regressione">Seduta di ipnosi regressiva</option>
-                <option value="presenza">Seduta in presenza a Fossombrone</option>
-                <option value="online">Seduta online</option>
+                <option value="tarocchi">Consultazione dei Tarocchi</option>
                 <option value="vip">Percorsi e Programma VIP</option>
                 <option value="libro">Il libro «Ipnosi e Karma»</option>
                 <option value="altro">Altro</option>
@@ -887,6 +891,19 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
             </button>
             <p class="form-foot-note">I campi contrassegnati con * sono obbligatori. L'invio avviene tramite il tuo programma di posta: nessun dato viene salvato o trasmesso a server esterni.</p>
+            <div class="direct-contact">
+              <p>Nessuna app per la posta a portata di mano? Contattami direttamente, anche senza form:</p>
+              <div class="direct-contact-links">
+                <a class="btn btn-gold" data-whatsapp href="#">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.94L2 22l5.2-1.49A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 013.5 15.4 8.1 8.1 0 01-6.9-.43l-.4-.22-3.03.87.88-2.95-.24-.4A8.1 8.1 0 0112.04 3.8zm-3.3 4.1c-.2 0-.5.05-.76.34-.27.3-1.02 1-1.02 2.44 0 1.44 1.05 2.83 1.2 3.03.14.19 2 3.24 4.96 4.4 2.45.97 2.95.78 3.48.73.53-.05 1.71-.7 1.95-1.37.24-.68.24-1.26.17-1.38-.07-.12-.27-.19-.56-.34-.3-.14-1.71-.84-1.97-.94-.27-.1-.46-.14-.66.15-.19.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.29-.02-.45.13-.6.13-.13.3-.34.44-.51.15-.17.2-.29.3-.49.1-.19.05-.36-.02-.51-.07-.15-.64-1.56-.88-2.13-.23-.56-.47-.49-.64-.5l-.62-.02z"/></svg>
+                  Scrivimi su WhatsApp
+                </a>
+                <a class="btn btn-gold" href="mailto:azaleaipnotista@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                  Scrivimi via email
+                </a>
+              </div>
+            </div>
           </form>
           <div class="form-success" id="formSuccess" role="status" aria-live="polite">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
@@ -910,7 +927,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
           <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="rgba(177,140,240,.4)" stroke-width="1"/><g transform="translate(16,17)"><ellipse rx="4" ry="7.5" cy="-5.5" fill="#c9a86a"/><ellipse rx="4" ry="7.5" cy="-5.5" fill="#b18cf0" transform="rotate(72)"/><ellipse rx="4" ry="7.5" cy="-5.5" fill="#b18cf0" transform="rotate(144)"/><ellipse rx="4" ry="7.5" cy="-5.5" fill="#b18cf0" transform="rotate(216)"/><ellipse rx="4" ry="7.5" cy="-5.5" fill="#b18cf0" transform="rotate(288)"/><circle r="1.6" cy="-2" fill="#e6cf9a"/></g></svg>
           <span class="brand-name">Azalea<small>Ipnotista · Medium</small></span>
         </a>
-        <p style="margin-top:16px">Ipnosi regressiva alle vite passate e mediumità, in presenza a Fossombrone (PU) e online da tutta Italia. Un viaggio interiore guidato con cura, rispetto e riservatezza.</p>
+        <p style="margin-top:16px">Ipnosi regressiva alle vite passate e consultazione dei Tarocchi, in presenza a Fossombrone (PU) e online da tutta Italia. Un viaggio interiore guidato con cura, rispetto e riservatezza.</p>
         <div class="footer-social">
           <a data-social="instagram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram di Azalea">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
@@ -920,6 +937,9 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
           </a>
           <a data-social="youtube" href="#" target="_blank" rel="noopener noreferrer" aria-label="Canale YouTube di Azalea">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5.2 3z"/></svg>
+          </a>
+          <a data-whatsapp href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp di Azalea">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.94L2 22l5.2-1.49A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 013.5 15.4 8.1 8.1 0 01-6.9-.43l-.4-.22-3.03.87.88-2.95-.24-.4A8.1 8.1 0 0112.04 3.8zm-3.3 4.1c-.2 0-.5.05-.76.34-.27.3-1.02 1-1.02 2.44 0 1.44 1.05 2.83 1.2 3.03.14.19 2 3.24 4.96 4.4 2.45.97 2.95.78 3.48.73.53-.05 1.71-.7 1.95-1.37.24-.68.24-1.26.17-1.38-.07-.12-.27-.19-.56-.34-.3-.14-1.71-.84-1.97-.94-.27-.1-.46-.14-.66.15-.19.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.29-.02-.45.13-.6.13-.13.3-.34.44-.51.15-.17.2-.29.3-.49.1-.19.05-.36-.02-.51-.07-.15-.64-1.56-.88-2.13-.23-.56-.47-.49-.64-.5l-.62-.02z"/></svg>
           </a>
           <a href="mailto:azaleaipnotista@gmail.com" aria-label="Email di Azalea">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
@@ -967,7 +987,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
 
 <aside class="cookie-banner" id="cookieBanner" aria-labelledby="cookieTitle" hidden>
   <h3 id="cookieTitle">Un piccolo avviso sui cookie</h3>
-  <p>Questo sito non usa cookie di profilazione né strumenti di tracciamento: ricordo soltanto la tua scelta qui espressa, nell'archiviazione locale del tuo browser. Le anteprime dei video provengono da YouTube e, cliccando, il video si apre direttamente su YouTube in una nuova finestra. Per saperne di più, consulta la <button type="button" class="linklike" data-dialog-open="privacyDialog">Privacy Policy</button>.</p>
+  <p>Questo sito non usa cookie di profilazione né strumenti di tracciamento: ricordo soltanto la tua scelta qui espressa, nell'archiviazione locale del tuo browser. Tutti i contenuti, comprese le anteprime dei video, sono ospitati direttamente su questo sito: quando clicchi su un video, questo si apre su YouTube in una nuova finestra. Per saperne di più, consulta la <button type="button" class="linklike" data-dialog-open="privacyDialog">Privacy Policy</button>.</p>
   <div class="cookie-actions">
     <button type="button" class="btn btn-gold" data-cookie-accept="accepted">Accetta</button>
     <button type="button" class="btn btn-ghost" data-cookie-accept="essential">Solo necessari</button>
@@ -989,11 +1009,9 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
     <p>Puoi esercitare in qualsiasi momento i diritti di accesso, rettifica, cancellazione e opposizione scrivendo a <a href="mailto:azaleaipnotista@gmail.com">azaleaipnotista@gmail.com</a>.</p>
     <h4>Cookie e servizi di terze parti</h4>
     <ul>
-      <li>Le anteprime dei video provengono da YouTube (i.ytimg.com) e vengono caricate quando la sezione diventa visibile; cliccando, il video si apre direttamente su YouTube in una nuova finestra, senza riproduzione incorporata nel sito.</li>
+      <li>Le anteprime dei video sono ospitate direttamente su questo sito; cliccando, il video si apre direttamente su YouTube in una nuova finestra, senza riproduzione incorporata. Durante la navigazione nessun dato viene quindi inviato a YouTube o ad altri servizi terzi.</li>
       <li>Il sito non utilizza cookie di profilazione né strumenti di tracciamento pubblicitario; la scelta fatta nel banner viene ricordata soltanto nell'archiviazione locale del tuo browser.</li>
     </ul>
-    <h4>Note</h4>
-    <p>Testo segnaposto: da rivedere e integrare con i riferimenti completi del titolare del trattamento prima della pubblicazione.</p>
   </div>
 </dialog>
 
@@ -1003,15 +1021,13 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
     <button class="dialog-close" data-dialog-close type="button" aria-label="Chiudi finestra">✕</button>
   </div>
   <div class="dialog-body">
-    <p>I contenuti di questo sito hanno finalità informative e divulgative sulla mia attività (ipnosi regressiva, mediumità e percorsi di crescita personale).</p>
+    <p>I contenuti di questo sito hanno finalità informative e divulgative sulla mia attività (ipnosi regressiva, consultazione dei Tarocchi e percorsi di crescita personale).</p>
     <h4>Natura del servizio</h4>
     <p>L'ipnosi regressiva e la consultazione dei Tarocchi non costituiscono attività mediche, psicologiche o psicoterapeutiche e non sostituiscono in alcun modo pareri, diagnosi o trattamenti di professionisti sanitari. In presenza di disturbi fisici o psicologici è consigliabile rivolgersi al medico o a uno psicoterapeuta.</p>
     <h4>Responsabilità</h4>
     <p>Le esperienze descritte sono personali: risultati ed effetti possono variare da persona a persona, nessun esito specifico può essere garantito. La partecipazione alle sedute implica consapevolezza della loro natura esperienziale.</p>
     <h4>Contenuti e testimonianze</h4>
     <p>Testimonianze e contenuti presentati sono pubblicati in forma sintetica; sono riportati solo casi condivisi liberamente dalle persone coinvolte, nel rispetto della riservatezza di ciascuno.</p>
-    <h4>Note</h4>
-    <p>Testo segnaposto: da rivedere con un professionista prima della pubblicazione definitiva.</p>
   </div>
 </dialog>
 
