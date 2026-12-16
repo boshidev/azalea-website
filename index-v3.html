@@ -145,8 +145,10 @@ header.site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(1
 .step-icon svg{width:26px;height:26px;color:var(--lilac)}
 .step h3{font-size:1.12rem;margin-bottom:.5em}
 .step p{color:var(--muted);font-size:.95rem}
-.assurance{margin-top:34px;display:flex;gap:14px;align-items:flex-start;background:rgba(212,180,106,.06);border:1px solid rgba(212,180,106,.22);border-radius:var(--radius-sm);padding:18px 20px;color:var(--gold-soft);font-size:.95rem}
-.assurance svg{width:22px;height:22px;flex:none;color:var(--gold);margin-top:2px}
+
+.footer-disclaimer{border-top:1px solid var(--line);padding-top:18px;margin-bottom:26px;color:var(--muted);font-size:.76rem;line-height:1.55;opacity:.75;max-width:75em}
+.svc-price{display:inline-block;margin-top:20px;font-family:var(--font-head);font-size:1.35rem;color:var(--gold-soft);border:1px solid rgba(212,180,106,.4);border-radius:999px;padding:7px 24px}
+.svc-first{max-width:640px;margin:30px auto 0;text-align:center;color:var(--gold-soft);font-size:.97rem}
 
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .place-card{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
@@ -203,12 +205,8 @@ header.site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(1
 .book::before{content:"";position:absolute;top:3px;bottom:3px;left:0;width:12px;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.06));border-radius:6px 0 0 6px;pointer-events:none}
 .book-caption{text-align:center;color:var(--muted);font-size:.85rem;margin-top:22px;letter-spacing:.06em}
 .book-body p{color:var(--muted)}
-.book-body .date-badge{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(212,180,106,.4);background:rgba(212,180,106,.07);color:var(--gold-soft);border-radius:999px;padding:8px 17px;font-size:.9rem;margin:0 0 22px}
-.book-body .date-badge svg{width:16px;height:16px;flex:none}
 .book-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;align-items:center}
 .amazon-note{color:var(--muted);font-size:.86rem;margin:10px 0 0}
-
-.quotes-note{text-align:center;color:var(--muted);font-size:.84rem;margin-top:26px}
 
 .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
 .info-cards{display:grid;gap:18px}
@@ -435,36 +433,24 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
               <stop offset="55%" stop-color="#221a44"/>
               <stop offset="100%" stop-color="#151030"/>
             </radialGradient>
-            <radialGradient id="mFull" cx="42%" cy="38%" r="72%">
-              <stop offset="0%" stop-color="#f2e3b6"/>
-              <stop offset="55%" stop-color="#e6cf9a"/>
-              <stop offset="100%" stop-color="#c8a253"/>
-            </radialGradient>
+            <clipPath id="hClip"><circle cx="220" cy="215" r="120"/></clipPath>
           </defs>
           <circle cx="220" cy="215" r="182" fill="url(#hGlow)"/>
           <circle cx="220" cy="215" r="206" fill="none" stroke="rgba(212,180,106,.35)" stroke-width="1" stroke-dasharray="2 7"/>
-          <circle cx="220" cy="215" r="126" fill="none" stroke="rgba(177,140,240,.32)" stroke-width="1"/>
-          <circle cx="220" cy="215" r="98" fill="none" stroke="rgba(177,140,240,.16)" stroke-width="1" stroke-dasharray="1 5"/>
-          <circle cx="220" cy="215" r="104" fill="none" stroke="rgba(230,207,154,.28)" stroke-width="1"/>
-          <circle cx="220" cy="215" r="92" fill="url(#mFull)"/>
-          <g fill="rgba(21,16,48,.08)">
-            <circle cx="194" cy="194" r="13"/>
-            <circle cx="240" cy="232" r="9"/>
-            <circle cx="214" cy="254" r="15"/>
-            <circle cx="249" cy="190" r="6"/>
-            <circle cx="188" cy="236" r="7"/>
-          </g>
-          <path transform="translate(131,126)" fill="#d4b46a" d="M0,-24 A24,24 0 0 1 0,24 A13.5,24 0 0 0 0,-24 Z"/>
-          <path transform="translate(309,304)" fill="#d4b46a" d="M0,-24 A24,24 0 0 0 0,24 A13.5,24 0 0 1 0,-24 Z"/>
-          <circle cx="309" cy="304" r="30" fill="none" stroke="rgba(212,180,106,.18)" stroke-width="1"/>
-          <circle cx="131" cy="126" r="30" fill="none" stroke="rgba(212,180,106,.18)" stroke-width="1"/>
+          <circle cx="220" cy="215" r="168" fill="none" stroke="rgba(177,140,240,.32)" stroke-width="1"/>
+          <image href="assets/foto/portale.jpg" x="100" y="95" width="240" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#hClip)" />
+          <circle cx="220" cy="215" r="132" fill="none" stroke="rgba(230,207,154,.28)" stroke-width="1"/>
+          <circle cx="101" cy="96" r="30" fill="none" stroke="rgba(212,180,106,.18)" stroke-width="1"/>
+          <circle cx="339" cy="334" r="30" fill="none" stroke="rgba(212,180,106,.18)" stroke-width="1"/>
+          <path transform="translate(101,96)" fill="#d4b46a" d="M0,-24 A24,24 0 0 1 0,24 A13.5,24 0 0 0 0,-24 Z"/>
+          <path transform="translate(339,334)" fill="#d4b46a" d="M0,-24 A24,24 0 0 0 0,24 A13.5,24 0 0 1 0,-24 Z"/>
           <line x1="352" y1="62" x2="328" y2="86" stroke="rgba(230,207,154,.4)" stroke-width="1.2" stroke-linecap="round"/>
           <g fill="#ece7f7">
-            <path d="M120 90l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z" opacity=".85"/>
-            <path d="M105 230l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".55"/>
+            <path d="M110 58l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z" opacity=".85"/>
+            <path d="M70 240l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".55"/>
             <path d="M350 250l1.8 4.2 4.2 1.8-4.2 1.8-1.8 4.2-1.8-4.2-4.2-1.8 4.2-1.8z" opacity=".6"/>
-            <path d="M300 340l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".5"/>
-            <path d="M148 326l1.8 4.2 4.2 1.8-4.2 1.8-1.8 4.2-1.8-4.2-4.2-1.8 4.2-1.8z" opacity=".65"/>
+            <path d="M298 346l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".5"/>
+            <path d="M148 320l1.8 4.2 4.2 1.8-4.2 1.8-1.8 4.2-1.8-4.2-4.2-1.8 4.2-1.8z" opacity=".65"/>
           </g>
           <g fill="#ece7f7">
             <circle cx="348" cy="168" r="1.5" opacity=".5"/>
@@ -496,6 +482,10 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
           <p>Ogni seduta è uno spazio protetto, nel quale esplorare memorie, emozioni e legami che risuonano con il presente: paure senza origine apparente, schemi che si ripetono, domande cui la ragione da sola non sa rispondere.</p>
           <p>Ti accolgo in presenza a <strong>Fossombrone (PU)</strong> e <strong>online da tutta Italia</strong>, con la stessa cura e lo stesso metodo. Mi trovi sui social, dove condivido riflessioni e momenti dal mio lavoro, e come ospite in interviste e podcast.</p>
           <div class="social-row">
+            <a class="social-chip" data-social="facebook" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.6 1.6-1.6h1.4V4.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4V11H7.7v3h2.4v7h3.4z"/></svg>
+              Facebook
+            </a>
             <a class="social-chip" data-social="instagram" href="#" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
               Instagram
@@ -503,6 +493,10 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
             <a class="social-chip" data-social="tiktok" href="#" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.5 3.9 3.8v3c-1.5 0-2.9-.5-3.9-1.2v5.7c0 3.4-2.5 5.8-5.7 5.8-3.2 0-5.7-2.5-5.7-5.7 0-3.4 2.9-5.9 6.3-5.6v3.1c-1.7-.4-3.2.7-3.2 2.5 0 1.5 1.2 2.6 2.6 2.6 1.6 0 2.7-1.2 2.7-2.9V3h3z"/></svg>
               TikTok
+            </a>
+            <a class="social-chip" data-social="youtube" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5.2 3z"/></svg>
+              YouTube
             </a>
             <a class="social-chip" href="mailto:azaleaipnotista@gmail.com">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
@@ -565,10 +559,6 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
           <p>Ogni seduta si chiude con un delicato ritorno al presente e un momento di condivisione, per integrare l'esperienza e lasciare la mente leggera.</p>
         </article>
       </div>
-      <p class="assurance reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
-        <span>L'ipnosi regressiva è un'esperienza di crescita personale e non sostituisce in alcun modo percorsi medici o psicoterapeutici. Puoi interrompere la seduta in qualsiasi momento: sei sempre tu ad avere il controllo.</span>
-      </p>
     </div>
   </section>
 
@@ -615,6 +605,39 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section id="servizi">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Da dove cominciare</p>
+        <h2>Le sedute base</h2>
+        <p>Due modi di incontrarsi, per iniziare senza impegni lunghi: una seduta di ipnosi regressiva o una lettura dei Tarocchi, in presenza a Fossombrone o online.</p>
+      </div>
+      <div class="compare">
+        <article class="place-card reveal">
+          <div class="place-head">
+            <h3>Seduta singola di ipnosi</h3>
+            <p class="place-sub">Circa 2 ore</p>
+          </div>
+          <div class="place-body">
+            <p>Una seduta individuale di ipnosi regressiva, tutta per te: un viaggio guidato nelle memorie più profonde, condotto con cura, ascolto e la massima riservatezza.</p>
+            <p class="svc-price">109 €</p>
+          </div>
+        </article>
+        <article class="place-card reveal">
+          <div class="place-head">
+            <h3>Consultazione dei Tarocchi</h3>
+            <p class="place-sub">1 ora</p>
+          </div>
+          <div class="place-body">
+            <p>Una lettura individuale dei Tarocchi: uno sguardo simbolico sulle tue domande, per fare chiarezza e riconoscere nuove direzioni.</p>
+            <p class="svc-price">49 €</p>
+          </div>
+        </article>
+      </div>
+      <p class="svc-first reveal">Ogni cammino comincia con una prima seduta: dopo la videochiamata conoscitiva, ci incontriamo per vivere concretamente il metodo e conoscerci davvero. Solo in un secondo momento, se e quando lo desideri, scegliamo insieme il percorso più adatto a te.</p>
     </div>
   </section>
 
@@ -669,7 +692,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
     <div class="container">
       <div class="section-head reveal">
         <p class="rule">Video e storie</p>
-        <h2>Per capire, prima di scegliere</h2>
+        <h2>Qualche informazione in più</h2>
         <p>Cinque video dal mio canale YouTube per avvicinarti con calma al mondo dell'ipnosi: la coscienza in seduta, la scelta tra online e presenza, e le interviste sul mio lavoro e sul libro. Cliccando, il video si apre direttamente su YouTube in una nuova finestra.</p>
       </div>
       <div class="video-grid">
@@ -734,10 +757,6 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
         <div class="book-body reveal">
           <p class="rule" style="justify-content:flex-start">Il libro</p>
           <h2>Ipnosi e Karma</h2>
-          <p class="date-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
-            Presentazione: 17 luglio 2025
-          </p>
           <p>«Ipnosi e Karma — come l'ipnosi ti cambia la vita.» Risveglia il tuo potenziale, lascia andare chi non ti desidera.</p>
           <p>E se il dolore che provi oggi fosse il riflesso di qualcosa vissuto in una vita passata? Ti sembra di ricadere sempre negli stessi schemi? Hai mai sentito che c'è un significato più profondo dietro ciò che vivi? Questo libro è per chi sente il richiamo dell'anima.</p>
           <p>Ipnosi e Karma è molto più di un libro: un romanzo che si veste da guida spirituale, un viaggio tra mente, cuore e coscienza, uno specchio che riflette ciò che l'anima già conosce.</p>
@@ -812,7 +831,6 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
         </div>
         <p class="rs-hint">Puoi scorrere con un dito, usare le frecce sulla tastiera o i pulsanti qui sopra.</p>
       </div>
-      <p class="quotes-note reveal">Le esperienze sono personali e i risultati possono variare da persona a persona.</p>
     </div>
   </section>
 
@@ -829,7 +847,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.8-7-11a7 7 0 0114 0c0 5.2-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
             <div>
               <h3>Studio di Fossombrone</h3>
-              <p>Piazza Togliatti 5<br />Fossombrone, Pesaro e Urbino (PU)<br />Su appuntamento</p>
+              <p><a href="https://maps.app.goo.gl/5KBFDHLUdZBh3DeX6" target="_blank" rel="noopener noreferrer">Piazza Togliatti 5<br />Fossombrone, Pesaro e Urbino (PU)</a><br />Su appuntamento</p>
             </div>
           </div>
           <div class="info-card">
@@ -933,6 +951,9 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
         </a>
         <p style="margin-top:16px">Ipnosi regressiva alle vite passate e consultazione dei Tarocchi, in presenza a Fossombrone (PU) e online da tutta Italia. Un viaggio interiore guidato con cura, rispetto e riservatezza.</p>
         <div class="footer-social">
+          <a data-social="facebook" href="#" target="_blank" rel="noopener noreferrer" aria-label="Pagina Facebook di Azalea">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.6 1.6-1.6h1.4V4.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4V11H7.7v3h2.4v7h3.4z"/></svg>
+          </a>
           <a data-social="instagram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram di Azalea">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
           </a>
@@ -973,8 +994,9 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
         </ul>
       </div>
     </div>
+    <p class="footer-disclaimer"><strong>Disclaimer:</strong> l'ipnosi regressiva e la consultazione dei Tarocchi sono esperienze di crescita personale e non costituiscono attività mediche, psicologiche o psicoterapeutiche: non sostituiscono in alcun modo pareri, diagnosi o trattamenti di professionisti sanitari e, in presenza di disturbi fisici o psicologici, è consigliabile rivolgersi al medico o a uno psicoterapeuta. Puoi interrompere ogni seduta in qualsiasi momento: sei sempre tu ad avere il controllo. Le esperienze descritte sono personali: risultati ed effetti possono variare da persona a persona e nessun esito specifico può essere garantito.</p>
     <div class="footer-bottom">
-      <p>© <span id="year">2026</span> Azalea — Ipnotista e Medium · Fossombrone (PU) · P.IVA [da inserire]</p>
+      <p>© <span id="year">2026</span> Azalea — Ipnotista e Medium · Fossombrone (PU)</p>
       <div class="footer-legal">
         <button type="button" data-dialog-open="privacyDialog">Privacy Policy</button>
         <button type="button" data-dialog-open="legalDialog">Avviso legale</button>
@@ -1043,6 +1065,7 @@ dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur
     whatsappNumber: "393299767836",
     whatsappMessage: "Ciao Azalea! Vorrei informazioni sulle sedute di ipnosi regressiva.",
     social: {
+      facebook: "https://www.facebook.com/p/Azalea-Ipnotista-Fossombrone-61551000698735/",
       instagram: "https://www.instagram.com/azalea_ipnotista_coach",
       tiktok: "https://www.tiktok.com/@azalea_ipnotista_coach",
       youtube: "https://www.youtube.com/@AzaleaIpnotistaMedium"
