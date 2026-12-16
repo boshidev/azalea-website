@@ -26,3 +26,11 @@ File index-v2.html. Apporta le seguenti modifiche:
     su whatsapp o tramite email, anche senza form
 - nella privacy policy elimina la sezione Note. Elimina sezioni simili anche da altre parti, se dovessero esserci.
 - elimina riferimenti alla 'mediumità': è una parola che non esiste
+========================================================================
+Ok, ora lavoriamo un po' sull'estetica. Lavora sul
+file index-v3.html.
+
+Il logo/favicon e l'immagine vettoriale nella hero section:
+cambiali. Come logo crea sempre un svg che però rappresenta la luna a tre fasi
+(crescente, piena, calante). Come immagine nella hero section
+rifatti al logo, ma puoi anche aggiungere dettagli
