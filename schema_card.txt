@@ -1,0 +1,77 @@
+SCHEMA CARDS
+- Immagine di testata (va bene anche croppata).
+- Titolo
+- Separatore ornamentale: simbolo a doppia mezzaluna/cerchio intrecciato.
+- Sottotitolo
+- Blocco prezzi:
+  - Prezzo originario
+  - Prezzo pacchetto
+- Elenco caratteristiche (bullet point list con icone svg locali):
+  - [Icona mazzo di carte] 3 incontri individuali di Tarocchi da 60 minuti
+  - [Icona fiore] Uno spazio dedicato a te per fare chiarezza, esplorare ciò che desideri e riconoscere nuove direzioni
+  - [Icona calendario] 2 mesi per dedicarti alle tue domande e ai tuoi obiettivi
+- Box omaggio:
+  - [Icona pacco regalo] IN OMAGGIO: meditazione speciale “Illumina la tua vita”
+- Pulsante CTA: "Prenota il tuo Percorso →"
+
+PERCORSO TAROCCHI AZALEA – ILLUMINA LA TUA VITA =========================
+Immagine testata: servizio-tarocchi.jpeg
+Prezzo originario: €147
+Prezzo pacchetto: €129
+ILLUMINA LA TUA VITA — ACCENDI NUOVE POSSIBILITÀ
+3 incontri individuali di Tarocchi da 60 minuti
+Uno spazio dedicato a te per fare chiarezza, esplorare ciò che desideri e riconoscere nuove direzioni
+2 mesi per dedicarti alle tue domande e ai tuoi obiettivi
+IN OMAGGIO: meditazione speciale “Illumina la tua vita”
+
+PERCORSI IPNOSI AZALEA ===================================================
+Immagine testata: servizio-ipnosi.jpeg
+TRASFORMA LA TUA VITA
+Prezzo originario: €327
+Prezzo pacchetto: €299
+PROGRAMMA DI 3 MESI
+3 MESI PER RIACCENDERE LA TUA LUCE
+3 sedute individuali di ipnosi regressiva
+Un incontro ogni 4 settimane
+Un cammino guidato per esplorare il tuo mondo interiore e riconoscere nuove risorse
+Spazio e tempo per dare valore ai tuoi obiettivi e alle nuove consapevolezze
+Un primo passo verso una versione di te più consapevole e luminosa.
+Rate: €150 + €149
+CAMBIA LA TUA VITA
+Prezzo originario: €654
+Prezzo pacchetto: €499
+
+PROGRAMMA DI 6 MESI
+6 MESI PER FAR EMERGERE LA TUA LUCE
+6 sedute individuali di ipnosi regressiva
+Un incontro ogni 4 settimane
+Un percorso più ampio per esplorare con continuità il tuo mondo interiore
+Tempo per riconoscere le tue risorse e integrare nuove consapevolezze
+Per costruire un rapporto più autentico con te stessa/o.
+Rate: €199 + €150 + €150
+
+PERCORSI IPNOSI + TAROCCHI AZALEA =========================================
+Immagine testata: servizio-ipnosi-tarocchi.jpeg
+TRASFORMA LA TUA VITA
+Prezzo originario: €474
+Prezzo pacchetto: €399
+PROGRAMMA DI 3 MESI
+ILLUMINA CIÒ CHE SEI, DAI SPAZIO A CIÒ CHE PUOI DIVENTARE
+3 sedute individuali di ipnosi regressiva, una ogni 4 settimane
+3 letture individuali di Tarocchi, una dopo ogni seduta
+1 meditazione personalizzata
+Due strumenti che si intrecciano per accompagnarti nell’esplorazione interiore e nella scoperta di nuove prospettive
+Un percorso per ritrovare il tuo centro e far brillare nuove possibilità.
+Rate: €200 + €199
+
+CAMBIA LA TUA VITA
+Prezzo originario: €948
+Prezzo pacchetto: €749
+PROGRAMMA DI 6 MESI
+6 MESI PER DIVENTARE PROTAGONISTA DELLA TUA EVOLUZIONE
+6 sedute individuali di ipnosi regressiva, una ogni 4 settimane
+6 letture individuali di Tarocchi, una dopo ogni seduta
+2 meditazioni personalizzate
+Un’esperienza completa che unisce esplorazione interiore, lettura simbolica e momenti di riflessione
+Un cammino continuativo per riconoscere il tuo valore, nutrire la tua luce e avvicinarti alla versione migliore di te.
+Rate: €299 + €225 + €225
