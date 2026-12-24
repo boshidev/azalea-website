@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Azalea — Ipnotista e Medium · Ipnosi regressiva a Fossombrone e online</title>
+<meta name="description" content="Sono Azalea, ipnotista e medium specializzata in ipnosi regressiva alle vite passate. Sedute in presenza a Fossombrone (PU) e online da tutta Italia. Chiamata conoscitiva gratuita di 15 minuti." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23130e26'/%3E%3Cpath transform='translate(8.2,16)' fill='%23c9a86a' d='M0,-3.5 A3.5,3.5 0 0 1 0,3.5 A1.9,3.5 0 0 0 0,-3.5 Z'/%3E%3Ccircle cx='16' cy='16' r='4.4' fill='%23e6cf9a'/%3E%3Cpath transform='translate(23.8,16)' fill='%23c9a86a' d='M0,-3.5 A3.5,3.5 0 0 0 0,3.5 A1.9,3.5 0 0 1 0,-3.5 Z'/%3E%3C/svg%3E" />
+<style>
+:root{
+  --bg:#0c0a17;
+  --bg-soft:#131024;
+  --bg-card:#181232;
+  --line:rgba(177,140,240,.18);
+  --line-strong:rgba(177,140,240,.34);
+  --text:#ece7f7;
+  --muted:#b3a7d4;
+  --lilac:#b18cf0;
+  --violet:#8a5cf5;
+  --violet-deep:#6f3ee0;
+  --gold:#d4b46a;
+  --gold-soft:#e6cf9a;
+  --white:#ffffff;
+  --danger:#f0909d;
+  --ok:#9ad7b5;
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow:0 18px 50px rgba(0,0,0,.45);
+  --font-head:Georgia,'Times New Roman',Times,serif;
+  --font-body:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --wrap:1140px;
+  --header-h:72px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-body);
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:var(--lilac)}
+h1,h2,h3,h4{font-family:var(--font-head);font-weight:400;line-height:1.18;margin:0 0 .6em;color:var(--white)}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+::selection{background:var(--violet);color:var(--white)}
+.container{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+section{padding:84px 0;scroll-margin-top:calc(var(--header-h) + 12px)}
+.skip-link{position:absolute;left:-999px;top:8px;background:var(--gold);color:#1a1206;padding:10px 16px;border-radius:8px;z-index:200;font-weight:600}
+.skip-link:focus{left:8px}
+
+header.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:100;height:var(--header-h);
+  display:flex;align-items:center;
+  background:rgba(12,10,23,.82);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease, background .3s ease;
+}
+header.site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(12,10,23,.94)}
+.header-inner{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--white)}
+.brand svg{width:32px;height:32px;flex:none}
+.brand-name{font-family:var(--font-head);font-size:1.5rem;letter-spacing:.04em}
+.brand-name small{display:block;font-family:var(--font-body);font-size:.62rem;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin-top:2px}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:26px;margin:0;padding:0}
+.main-nav a{color:var(--muted);text-decoration:none;font-size:.94rem;letter-spacing:.02em;transition:color .2s}
+.main-nav a:hover,.main-nav a:focus{color:var(--gold-soft)}
+.header-cta{flex:none;border:1px solid var(--line-strong);color:var(--text);padding:9px 18px;border-radius:999px;text-decoration:none;font-size:.9rem;transition:border-color .2s,background .2s}
+.header-cta:hover{border-color:var(--gold);background:rgba(212,180,106,.08)}
+.nav-toggle{display:none;margin-left:auto;background:none;border:1px solid var(--line-strong);border-radius:10px;padding:8px 11px;cursor:pointer;color:var(--text)}
+.nav-toggle svg{width:22px;height:22px}
+
+.hero{position:relative;padding:calc(var(--header-h) + 90px) 0 100px;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%,rgba(236,231,247,.9) 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 28% 74%,rgba(236,231,247,.55) 50%,transparent 51%),
+    radial-gradient(1.8px 1.8px at 44% 30%,rgba(230,207,154,.8) 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 61% 12%,rgba(236,231,247,.6) 50%,transparent 51%),
+    radial-gradient(1.6px 1.6px at 73% 58%,rgba(177,140,240,.85) 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 84% 27%,rgba(236,231,247,.7) 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 92% 80%,rgba(230,207,154,.65) 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 8% 55%,rgba(236,231,247,.5) 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 51% 88%,rgba(236,231,247,.6) 50%,transparent 51%),
+    radial-gradient(1.3px 1.3px at 66% 82%,rgba(177,140,240,.6) 50%,transparent 51%);
+  animation:twinkle 7s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.55}to{opacity:1}}
+.hero::after{
+  content:"";position:absolute;inset:auto -20% -60% -20%;height:70%;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 100%,rgba(111,62,224,.28),transparent 62%);
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;z-index:1}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;margin:0 0 20px}
+.kicker::before,.kicker::after{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);letter-spacing:.01em}
+.hero h1 em{font-style:italic;color:var(--gold-soft)}
+.hero .lead{font-size:1.16rem;color:var(--muted);max-width:34em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 18px}
+.hero-note{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.9rem}
+.hero-note svg{width:16px;height:16px;flex:none;color:var(--lilac)}
+.hero-art{justify-self:center;width:min(100%,440px)}
+.hero-art img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line-strong);box-shadow:var(--shadow);display:block}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;text-decoration:none;font-weight:600;font-size:1rem;border:1px solid transparent;cursor:pointer;font-family:var(--font-body);transition:transform .2s ease,box-shadow .2s ease,background .2s ease,border-color .2s}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primary{background:linear-gradient(120deg,var(--violet-deep),var(--violet));color:var(--white);box-shadow:0 10px 30px rgba(111,62,224,.4)}
+.btn-primary:hover{background:linear-gradient(120deg,var(--violet),#9b6bf2);transform:translateY(-2px);box-shadow:0 14px 36px rgba(111,62,224,.5)}
+.btn-ghost{background:rgba(177,140,240,.06);border-color:var(--line-strong);color:var(--text)}
+.btn-ghost:hover{border-color:var(--lilac);background:rgba(177,140,240,.14);transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(120deg,#c8a253,#e2c284);color:#221605;box-shadow:0 10px 28px rgba(212,180,106,.3)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(212,180,106,.42)}
+.btn[aria-disabled="true"],.btn.is-disabled{opacity:.55;cursor:not-allowed;transform:none!important}
+
+.section-head{max-width:720px;margin:0 auto 46px;text-align:center}
+.section-head h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+.section-head p{color:var(--muted);font-size:1.06rem;text-align:center}
+.section-head.center{margin-left:auto;margin-right:auto}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;margin:0 0 14px;color:var(--gold);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
+.rule::before,.rule::after{content:"";height:1px;width:64px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about-art{position:relative;justify-self:center;width:min(100%,380px)}
+.about-art img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line-strong);box-shadow:var(--shadow);display:block}
+.about-art figcaption{text-align:center;color:var(--muted);font-size:.85rem;margin-top:12px;letter-spacing:.06em}
+.about-body p{color:var(--muted)}
+.about-body strong{color:var(--gold-soft);font-weight:600}
+.social-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.social-chip{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line-strong);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--text);font-size:.9rem;transition:border-color .2s,background .2s}
+.social-chip svg{width:17px;height:17px;color:var(--lilac)}
+.social-chip:hover{border-color:var(--lilac);background:rgba(177,140,240,.1)}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px}
+.step{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;position:relative}
+.step-num{position:absolute;top:18px;right:22px;font-family:var(--font-head);font-size:2rem;color:rgba(177,140,240,.22);line-height:1}
+.step-icon{width:52px;height:52px;border-radius:14px;background:rgba(177,140,240,.1);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.step-icon svg{width:26px;height:26px;color:var(--lilac)}
+.step h3{font-size:1.12rem;margin-bottom:.5em}
+.step p{color:var(--muted);font-size:.95rem}
+
+.footer-disclaimer{border-top:1px solid var(--line);padding-top:18px;margin-bottom:26px;color:var(--muted);font-size:.76rem;line-height:1.55;opacity:.75;max-width:75em}
+.svc-price{display:inline-block;margin-top:20px;font-family:var(--font-head);font-size:1.35rem;color:var(--gold-soft);border:1px solid rgba(212,180,106,.4);border-radius:999px;padding:7px 24px}
+.svc-first{max-width:640px;margin:30px auto 0;text-align:center;color:var(--gold-soft);font-size:.97rem}
+
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.place-card{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.place-head{padding:30px 30px 22px;border-bottom:1px solid var(--line);background:linear-gradient(160deg,rgba(111,62,224,.16),transparent 70%)}
+.place-head h3{font-size:1.45rem;margin-bottom:.35em}
+.place-head .place-sub{color:var(--gold);font-size:.92rem;letter-spacing:.05em;margin:0}
+.place-body{padding:26px 30px 30px;color:var(--muted);flex:1}
+.place-body ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.place-body li{display:flex;gap:11px;align-items:flex-start;font-size:.96rem}
+.place-body li svg{width:18px;height:18px;flex:none;color:var(--lilac);margin-top:3px}
+.place-body address{font-style:normal;display:flex;gap:11px;align-items:center;margin:0 0 16px;color:var(--text);font-size:.98rem}
+.place-body address svg{width:18px;height:18px;color:var(--gold);flex:none}
+
+.vip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:44px}
+.vip-path{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;text-align:left;position:relative;overflow:hidden}
+.vip-path::after{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,var(--violet-deep),var(--lilac))}
+.vip-path h3{font-size:1.2rem;margin-bottom:.4em}
+.vip-path p{color:var(--muted);font-size:.93rem}
+.vip-path .vp-dur{display:inline-block;margin-top:14px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(212,180,106,.35);border-radius:999px;padding:5px 13px}
+.vip-panel{background:linear-gradient(150deg,rgba(111,62,224,.14),rgba(212,180,106,.05));border:1px solid var(--line-strong);border-radius:var(--radius);padding:40px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.vip-panel h3{font-size:1.4rem}
+.vip-panel p{color:var(--muted)}
+.vip-perks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.vip-perks li{display:flex;gap:11px;align-items:flex-start;color:var(--text);font-size:.98rem}
+.vip-perks li svg{width:18px;height:18px;flex:none;color:var(--gold);margin-top:3px}
+.vip-panel-cta{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.vip-panel-cta .btn{align-self:flex-start}
+.vip-fine{margin:14px 0 0;color:var(--muted);font-size:.86rem}
+.vip-badge{max-width:520px;margin:0 auto 12px}
+.vip-badge img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--line-strong);box-shadow:var(--shadow);display:block}
+
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.video-item h3{font-size:1.06rem;margin:18px 0 .25em}
+.video-item p{color:var(--muted);font-size:.92rem}
+.yt-facade{position:relative;aspect-ratio:16/9;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--line-strong);background:
+  radial-gradient(ellipse at 32% 28%,rgba(177,140,240,.32),transparent 55%),
+  radial-gradient(ellipse at 78% 80%,rgba(212,180,106,.16),transparent 52%),
+  linear-gradient(150deg,#1b1436,#0d0a1c);
+  cursor:pointer;padding:0;width:100%;display:block;transition:box-shadow .25s,border-color .25s;text-align:left;text-decoration:none;color:inherit}
+.yt-facade:hover{border-color:var(--lilac);box-shadow:0 16px 40px rgba(111,62,224,.35)}
+.yt-facade .yt-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;filter:saturate(.9)}
+.yt-facade:hover .yt-thumb{opacity:1}
+.yt-facade .stars{position:absolute;inset:0;pointer-events:none}
+.yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--white)}
+.yt-play .disc{width:72px;height:72px;border-radius:50%;background:rgba(177,140,240,.2);border:1px solid rgba(230,207,154,.55);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px);transition:background .2s,transform .2s}
+.yt-facade:hover .yt-play .disc{background:rgba(177,140,240,.36);transform:scale(1.06)}
+.yt-play svg{width:28px;height:28px;color:var(--gold-soft)}
+.yt-play span{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-soft)}
+.yt-fallback{position:absolute;left:0;right:0;bottom:0;background:rgba(12,10,23,.85);color:var(--muted);font-size:.82rem;text-align:center;padding:7px 10px;border-top:1px solid var(--line)}
+
+.book-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.book-display{justify-self:center;perspective:1200px;width:min(100%,340px)}
+.book{position:relative;border-radius:6px 14px 14px 6px;box-shadow:var(--shadow);transform:rotateY(-14deg) rotateX(4deg);transition:transform .5s ease}
+.book:hover{transform:rotateY(-6deg) rotateX(2deg)}
+.book svg,.book img{width:100%;height:auto;border-radius:6px 14px 14px 6px;display:block}
+.book::before{content:"";position:absolute;top:3px;bottom:3px;left:0;width:12px;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.06));border-radius:6px 0 0 6px;pointer-events:none}
+.book-caption{text-align:center;color:var(--muted);font-size:.85rem;margin-top:22px;letter-spacing:.06em}
+.book-body p{color:var(--muted)}
+.book-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;align-items:center}
+.amazon-note{color:var(--muted);font-size:.86rem;margin:10px 0 0}
+
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.info-cards{display:grid;gap:18px}
+.info-card{display:flex;gap:16px;background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius-sm);padding:20px 22px}
+.info-card svg{width:22px;height:22px;flex:none;color:var(--lilac);margin-top:2px}
+.info-card h3{font-size:1.02rem;margin-bottom:.2em}
+.info-card p{color:var(--muted);font-size:.92rem;margin:0}
+.info-card a{color:var(--gold-soft);text-decoration-color:rgba(230,207,154,.4)}
+
+.contact-form-wrap{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:38px}
+.contact-form-wrap h3{font-size:1.35rem}
+.form-hint{color:var(--muted);font-size:.94rem;margin-bottom:24px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.9rem;font-weight:600;margin-bottom:7px;color:var(--text)}
+.field input,.field select,.field textarea{
+  width:100%;background:var(--bg-soft);border:1px solid var(--line-strong);border-radius:10px;
+  color:var(--text);padding:13px 15px;font-family:var(--font-body);font-size:.98rem;transition:border-color .2s;
+}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23b3a7d4' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 15px center}
+.field textarea{resize:vertical;min-height:120px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--lilac);box-shadow:0 0 0 3px rgba(177,140,240,.18)}
+.field .error{display:none;color:var(--danger);font-size:.82rem;margin-top:6px}
+.field.has-error input,.field.has-error select,.field.has-error textarea{border-color:var(--danger)}
+.field.has-error .error{display:block}
+.consent{display:flex;gap:11px;align-items:flex-start;margin-bottom:22px;color:var(--muted);font-size:.88rem}
+.consent input{width:18px;height:18px;margin-top:2px;accent-color:var(--violet);flex:none}
+.consent.has-error .consent-box{outline:1px solid var(--danger);outline-offset:2px;border-radius:4px}
+.consent .error{display:none;color:var(--danger);font-size:.82rem}
+.consent.has-error .error{display:block}
+.form-success{display:none;text-align:center;padding:34px 20px}
+.form-success svg{width:56px;height:56px;color:var(--ok);margin:0 auto 16px}
+.form-success h3{font-size:1.3rem}
+.form-success p{color:var(--muted)}
+.contact-form.is-hidden,.form-success.is-visible{display:none}
+.form-success.is-visible{display:block}
+.form-foot-note{color:var(--muted);font-size:.84rem;margin-top:16px;text-align:center}
+.direct-contact{margin-top:18px;padding:16px;border:1px solid rgba(212,180,106,.42);background:rgba(212,180,106,.08);border-radius:var(--radius-sm);text-align:center}
+.direct-contact p{color:var(--gold-soft);font-size:.9rem;margin:0 0 12px;font-weight:600}
+.direct-contact-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.direct-contact-links .btn{padding:11px 20px;font-size:.92rem}
+.direct-contact-links svg{width:18px;height:18px;flex:none}
+
+footer.site-footer{border-top:1px solid var(--line);background:var(--bg-soft);padding:56px 0 34px;margin-top:40px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;margin-bottom:40px}
+.footer-brand p{color:var(--muted);font-size:.92rem;max-width:30em}
+.footer-col h4{font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.footer-col a{color:var(--muted);text-decoration:none;font-size:.94rem;transition:color .2s}
+.footer-col a:hover{color:var(--gold-soft)}
+.footer-col button{background:none;border:none;padding:0;color:var(--muted);font-size:.94rem;font-family:var(--font-body);cursor:pointer;text-decoration:underline;text-underline-offset:3px;transition:color .2s}
+.footer-col button:hover{color:var(--gold-soft)}
+.footer-social{display:flex;gap:12px;margin-top:18px}
+.footer-social a{width:38px;height:38px;border:1px solid var(--line-strong);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:border-color .2s,color .2s}
+.footer-social a:hover{border-color:var(--gold);color:var(--gold-soft)}
+.footer-social svg{width:18px;height:18px}
+.footer-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--muted);font-size:.86rem}
+.footer-legal{display:flex;gap:22px;flex-wrap:wrap}
+.footer-legal button,.footer-legal a{background:none;border:none;padding:0;color:var(--muted);font-size:.86rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.footer-legal button:hover,.footer-legal a:hover{color:var(--gold-soft)}
+
+dialog.privacy-dialog{background:var(--bg-card);color:var(--text);border:1px solid var(--line-strong);border-radius:var(--radius);max-width:640px;width:calc(100% - 40px);padding:0;box-shadow:var(--shadow)}
+dialog.privacy-dialog::backdrop{background:rgba(5,4,10,.75);backdrop-filter:blur(3px)}
+.dialog-head{display:flex;justify-content:space-between;align-items:flex-start;padding:28px 30px 16px;border-bottom:1px solid var(--line)}
+.dialog-head h3{margin:0;font-size:1.3rem}
+.dialog-close{background:none;border:1px solid var(--line-strong);border-radius:8px;color:var(--text);width:34px;height:34px;font-size:1rem;cursor:pointer;flex:none}
+.dialog-close:hover{border-color:var(--gold)}
+.dialog-body{padding:22px 30px 30px;color:var(--muted);font-size:.94rem;max-height:60vh;overflow:auto}
+.dialog-body h4{color:var(--gold-soft);font-size:1rem;margin:1.2em 0 .4em}
+.dialog-body p{margin-bottom:.9em}
+.dialog-body ul{padding-left:20px;margin:0 0 1em}
+
+.ipnosis-manifesto{max-width:780px;margin:0 auto;text-align:center}
+.ipnosis-manifesto p{color:var(--muted);font-size:1.02rem}
+.ipnosis-manifesto .im-lead{font-family:var(--font-head);font-size:clamp(1.45rem,2.8vw,2rem);color:var(--white);line-height:1.25;margin-bottom:.8em}
+.ipnosis-manifesto .im-lead strong{color:var(--gold-soft);font-weight:400;font-style:italic}
+.ipnosis-manifesto .im-final{font-family:var(--font-head);font-size:1.3rem;color:var(--gold-soft);margin:1.2em 0 .4em}
+.ipnosis-manifesto .im-sign{color:var(--text);font-style:italic;font-size:1.06rem}
+
+.vp-personal{max-width:620px;margin:26px auto 0;text-align:center;color:var(--gold-soft);font-size:.95rem}
+
+.reviews-slider{max-width:360px;margin:0 auto 26px}
+.rs-frame{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--bg-card);box-shadow:var(--shadow);overflow:hidden}
+.rs-viewport{overflow:hidden;touch-action:pan-y;cursor:grab}
+.rs-viewport:active{cursor:grabbing}
+.rs-track{display:flex;transition:transform .55s ease}
+.rs-slide{flex:0 0 100%;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#1b1436,#110d24)}
+.rs-slide img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
+.rs-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:18px}
+.rs-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(177,140,240,.06);color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:border-color .2s,background .2s}
+.rs-btn:hover{border-color:var(--lilac);background:rgba(177,140,240,.16)}
+.rs-btn svg{width:20px;height:20px}
+.rs-counter{margin:0;color:var(--muted);font-size:.95rem;letter-spacing:.08em;min-width:72px;text-align:center}
+.rs-hint{text-align:center;color:var(--muted);font-size:.8rem;margin:12px 0 0}
+
+.book-details{border:1px solid var(--line);border-radius:var(--radius-sm);background:rgba(12,10,23,.35);margin-top:20px;overflow:hidden}
+.book-details summary{cursor:pointer;padding:13px 18px;color:var(--gold-soft);font-weight:600;font-size:.92rem;list-style:none;display:flex;align-items:center;gap:10px;transition:color .2s}
+.book-details summary::-webkit-details-marker{display:none}
+.book-details summary:hover{color:var(--gold)}
+.book-details .sum-plus{font-family:var(--font-head);font-size:1.25rem;color:var(--gold);width:14px;flex:none;line-height:1}
+.book-details-body{padding:0 18px 16px}
+.book-details-body p{color:var(--muted)}
+.book-details-body ul{list-style:none;margin:0 0 1em;padding:0;display:grid;gap:7px}
+.book-details-body li{position:relative;padding-left:20px;color:var(--muted);font-size:.95rem}
+.book-details-body li::before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;border-radius:50%;background:rgba(212,180,106,.55)}
+.book-details-body strong{color:var(--gold-soft)}
+
+.cookie-banner{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:calc(100% - 32px);max-width:640px;z-index:150;background:var(--bg-card);border:1px solid var(--line-strong);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;display:flex;flex-direction:column;gap:14px;animation:cb-in .45s ease}
+.cookie-banner[hidden]{display:none}
+.cookie-banner h3{font-size:1.12rem;margin:0}
+.cookie-banner p{color:var(--muted);font-size:.88rem;margin:0}
+.cookie-banner .linklike{background:none;border:none;padding:0;color:var(--gold-soft);font-family:var(--font-body);font-size:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cookie-banner .linklike:hover{color:var(--gold)}
+.cookie-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.cookie-actions .btn{padding:11px 22px;font-size:.92rem}
+@keyframes cb-in{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+
+.cookie-fab{position:fixed;right:18px;bottom:18px;z-index:140;width:46px;height:46px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(24,18,50,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--gold-soft);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:border-color .2s,color .2s,transform .2s}
+.cookie-fab svg{width:22px;height:22px}
+.cookie-fab:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.cookie-fab[hidden]{display:none}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-visible{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .vip-grid{grid-template-columns:1fr 1fr}
+  .video-grid{grid-template-columns:1fr 1fr}
+  .vip-panel{grid-template-columns:1fr;gap:26px;padding:32px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .main-nav{position:fixed;top:var(--header-h);left:0;right:0;background:rgba(12,10,23,.98);border-bottom:1px solid var(--line);transform:translateY(-140%);transition:transform .3s ease;z-index:90}
+  .main-nav.is-open{transform:none}
+  .main-nav ul{flex-direction:column;gap:0;padding:12px 24px 20px}
+  .main-nav li a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-size:1.02rem}
+  .header-cta{display:none}
+  .hero-grid,.about-grid,.book-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .hero-art{order:-1;width:min(70%,320px)}
+  .compare{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:64px 0}
+  .steps,.vip-grid,.video-grid{grid-template-columns:1fr}
+  .reviews-slider{max-width:none}
+  .footer-grid{grid-template-columns:1fr;gap:30px}
+  .hero{padding-top:calc(var(--header-h) + 56px)}
+  .contact-form-wrap{padding:26px 20px}
+  .hero-ctas .btn{width:100%}
+  .cookie-banner{padding:18px 16px;bottom:12px}
+  .cookie-actions .btn{flex:1}
+  .cookie-fab{right:12px;bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero::before{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .rs-track{transition:none}
+  .cookie-banner{animation:none}
+  .book,.book:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Vai al contenuto principale</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="#home" aria-label="Azalea, torna all'inizio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="rgba(177,140,240,.4)" stroke-width="1"/><path transform="translate(8.2,16)" fill="#c9a86a" d="M0,-3.5 A3.5,3.5 0 0 1 0,3.5 A1.9,3.5 0 0 0 0,-3.5 Z"/><circle cx="16" cy="16" r="4.4" fill="#e6cf9a"/><path transform="translate(23.8,16)" fill="#c9a86a" d="M0,-3.5 A3.5,3.5 0 0 0 0,3.5 A1.9,3.5 0 0 1 0,-3.5 Z"/></svg>
+      <span class="brand-name">Azalea<small>Ipnotista · Medium</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Apri il menu di navigazione">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Navigazione principale">
+      <ul>
+          <li><a href="#chi-e">Chi sono</a></li>
+        <li><a href="#ipnosi">Ipnosi regressiva</a></li>
+        <li><a href="#sedute">Le sedute</a></li>
+        <li><a href="#vip">Percorsi VIP</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#libro">Il libro</a></li>
+        <li><a href="#recensioni">Recensioni</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contatti">Chiamata conoscitiva gratuita</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <p class="kicker">Fossombrone (PU) · Online</p>
+        <h1>Ipnosi regressiva alle <em>vite passate</em>, in presenza e online</h1>
+        <p class="lead">Un viaggio guidato nelle memorie più profonde della tua anima, per riconoscere ciò che si ripete, comprendere i blocchi interiori ed esplorare le vite passate, aprirti alla tua dimensione spirituale e ritrovare serenità, leggerezza e nuove possibilità nella vita di oggi.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#contatti">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M4 6h9a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2z"/></svg>
+            Prenota la chiamata conoscitiva gratuita (15 minuti)
+          </a>
+          <a class="btn btn-ghost" data-whatsapp href="#">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.94L2 22l5.2-1.49A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 013.5 15.4 8.1 8.1 0 01-6.9-.43l-.4-.22-3.03.87.88-2.95-.24-.4A8.1 8.1 0 0112.04 3.8zm-3.3 4.1c-.2 0-.5.05-.76.34-.27.3-1.02 1-1.02 2.44 0 1.44 1.05 2.83 1.2 3.03.14.19 2 3.24 4.96 4.4 2.45.97 2.95.78 3.48.73.53-.05 1.71-.7 1.95-1.37.24-.68.24-1.26.17-1.38-.07-.12-.27-.19-.56-.34-.3-.14-1.71-.84-1.97-.94-.27-.1-.46-.14-.66.15-.19.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.29-.02-.45.13-.6.13-.13.3-.34.44-.51.15-.17.2-.29.3-.49.1-.19.05-.36-.02-.51-.07-.15-.64-1.56-.88-2.13-.23-.56-.47-.49-.64-.5l-.62-.02z"/></svg>
+            Scrivimi su WhatsApp
+          </a>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6l7-3z"/></svg>
+          Ascolto personale · Massima riservatezza · Empatia e sorriso
+        </p>
+      </div>
+      <div class="hero-art">
+        <img src="assets/foto/portale.png" alt="Il portale dell'anima: ipnosi regressiva alle vite passate" width="768" height="694" />
+      </div>
+    </div>
+  </section>
+
+  <section id="chi-e">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Chi sono</p>
+        <h2>Chi sono</h2>
+        <p>Sono Azalea, ipnotista e medium di nascita. Accompagno le persone in percorsi di ipnosi regressiva e Tarocchi, con ascolto, sensibilità e rispetto per la storia e i tempi di ciascuno.</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-art reveal">
+          <img src="assets/foto/foto-azalea.jpeg" alt="Azalea, ipnotista e medium" width="1254" height="1254" />
+          <figcaption>Uno spazio riservato, in presenza e online</figcaption>
+        </figure>
+        <div class="about-body reveal">
+          <p>Il mio lavoro unisce la guida dell'ipnosi regressiva, l'intuizione e una profonda attenzione alla dimensione interiore e spirituale di ogni persona. Ti accompagno a esplorare le memorie delle vite passate, aprire i tuoi sensi spirituali e riconnetterti con te stesso, con la tua anima e con il tuo cammino.</p>
+          <p>Se ti sembra di vivere sempre la stessa storia, di ritrovarti in relazioni che si ripetono, di compiere scelte che ti riportano al punto di partenza o di convivere con paure, tristezza e blocchi difficili da comprendere, qui puoi dedicare uno spazio a ciò che senti e desideri trasformare. A volte, per guardare avanti con serenità e tornare a sorridere, abbiamo bisogno di comprendere ciò che ci tiene legati al passato.</p>
+          <p>Il mio studio si trova a <strong>Fossombrone (PU)</strong>, ma lavoro anche <strong>online in tutta Italia e all'estero</strong>, con la stessa cura e vicinanza. Sui social condivido riflessioni e contenuti del mio lavoro, interviste e aggiornamenti sulla mia formazione continua. Perché non si finisce mai di imparare!</p>
+          <div class="social-row">
+            <a class="social-chip" data-social="facebook" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.6 1.6-1.6h1.4V4.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4V11H7.7v3h2.4v7h3.4z"/></svg>
+              Facebook
+            </a>
+            <a class="social-chip" data-social="instagram" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
+              Instagram
+            </a>
+            <a class="social-chip" data-social="tiktok" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.5 3.9 3.8v3c-1.5 0-2.9-.5-3.9-1.2v5.7c0 3.4-2.5 5.8-5.7 5.8-3.2 0-5.7-2.5-5.7-5.7 0-3.4 2.9-5.9 6.3-5.6v3.1c-1.7-.4-3.2.7-3.2 2.5 0 1.5 1.2 2.6 2.6 2.6 1.6 0 2.7-1.2 2.7-2.9V3h3z"/></svg>
+              TikTok
+            </a>
+            <a class="social-chip" data-social="youtube" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5.2 3z"/></svg>
+              YouTube
+            </a>
+            <a class="social-chip" href="mailto:azaleaipnotista@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ipnosi" style="background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Il percorso</p>
+        <h2>Cos'è l'ipnosi</h2>
+        <p>Un viaggio per comprendere più a fondo ciò che vivi, riconoscere i cicli che si ripetono e aprirti a nuove possibilità. Qui ti spiego come ti accompagno durante ogni seduta.</p>
+      </div>
+      <div class="ipnosis-manifesto reveal">
+        <p class="im-lead">L'ipnosi è uno stato di <strong>Ipercoscienza</strong>.</p>
+        <p>Uno spazio sacro dove tristezza, ansia, paura e blocchi lasciano il posto a serenità e consapevolezza. Dove l'amore pervade il cuore.</p>
+        <p>Un viaggio di ri-connessione profonda con se stessi e le altre dimensioni. Un canale per potenziare i propri sensi spirituali.</p>
+        <p>Uno strumento per rigenerare tramite l'energia dell'universo. Un portale per raggiungere la propria missione.</p>
+        <p>Una luce per illuminare e comprendere il proprio vissuto.</p>
+        <p class="im-final">Questo, e tanto altro, è l'ipnosi.</p>
+        <p>Difficile descrivere a parole ciò che l'esperienza stessa è in grado di svelare.</p>
+        <p class="im-sign">Ti aspetto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sedute" style="background:linear-gradient(180deg,rgba(12,10,23,.87),rgba(12,10,23,.94)),url('assets/foto/studio.jpeg') center/cover no-repeat">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Dove ci si incontra</p>
+        <h2>In presenza a Fossombrone e online</h2>
+        <p>Due modalità per incontrarci, con la stessa attenzione e guida. Scegli quella in cui ti senti più a tuo agio.</p>
+      </div>
+      <div class="compare">
+        <article class="place-card reveal">
+          <div class="place-head">
+            <h3>In presenza</h3>
+            <p class="place-sub">Fossombrone · Pesaro e Urbino</p>
+          </div>
+          <div class="place-body">
+            <address>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.8-7-11a7 7 0 0114 0c0 5.2-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <a href="https://maps.app.goo.gl/5KBFDHLUdZBh3DeX6" target="_blank" rel="noopener noreferrer">Piazza Togliatti 5, Fossombrone (PU)</a>
+            </address>
+          </div>
+        </article>
+        <article class="place-card reveal">
+          <div class="place-head">
+            <h3>Online</h3>
+            <p class="place-sub">Da tutta Italia e dall'estero</p>
+          </div>
+          <div class="place-body">
+            <address>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg>
+              Videochiamata, comodamente dal tuo spazio
+            </address>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="servizi">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Da dove cominciare</p>
+        <h2>Le sedute base</h2>
+        <p>Puoi iniziare con una seduta individuale di ipnosi regressiva o una lettura dei Tarocchi, in presenza a Fossombrone oppure online. È un primo incontro dedicato a ciò che desideri comprendere, approfondire o trasformare.</p>
+      </div>
+      <div class="compare">
+        <article class="place-card reveal">
+          <div class="place-head">
+            <h3>Seduta singola di ipnosi regressiva</h3>
+            <p class="place-sub">Circa 2 ore</p>
+          </div>
+          <div class="place-body">
+            <p>Un incontro individuale dedicato a te: un viaggio guidato nelle memorie più profonde, condotto con cura, ascolto e la massima riservatezza.</p>
+            <p class="svc-price">109 €</p>
+          </div>
+        </article>
+        <article class="place-card reveal">
+          <div class="place-head">
+            <h3>Lettura individuale dei Tarocchi</h3>
+            <p class="place-sub">1 ora</p>
+          </div>
+          <div class="place-body">
+            <p>Un consulto dedicato alle tue domande: attraverso la lettura dei miei Tarocchi osserviamo le situazioni che stai vivendo e le possibili direzioni da intraprendere.</p>
+            <p class="svc-price">49 €</p>
+          </div>
+        </article>
+      </div>
+      <p class="svc-first reveal">Il primo passo è una chiamata conoscitiva gratuita di 15 minuti: ci presentiamo, mi racconti cosa stai vivendo e cosa desideri cambiare, puoi farmi le tue prime domande e conoscere il mio metodo. In seguito potrai scegliere liberamente una seduta singola — ipnosi a 109 € o lettura dei Tarocchi a 49 € — oppure valutare insieme a me un percorso continuativo.</p>
+      <div style="text-align:center;margin-top:34px" class="reveal">
+        <a class="btn btn-primary" href="#contatti">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M4 6h9a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2z"/></svg>
+          Prenota la chiamata conoscitiva gratuita
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="vip" style="background:linear-gradient(180deg,transparent,rgba(111,62,224,.08) 30%,transparent)">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Un cammino pensato per te</p>
+        <h2>Percorsi e Programma Clienti VIP</h2>
+        <p><em>Un percorso, più spazio per te.</em><br />Ti accompagno con continuità, passo dopo passo, a comprendere i meccanismi che ti riportano nelle stesse situazioni, riconoscere le risorse che hai a disposizione e sperimentare nuove possibilità. Un cammino per lasciare andare ciò che ti appesantisce, ritrovare fiducia e leggerezza, riconnetterti con la tua essenza e riscoprire il piacere di vivere con serenità e con il sorriso nel cuore. Ogni percorso viene definito insieme, a partire dalla tua storia e da ciò che desideri trasformare.</p>
+      </div>
+      <div class="vip-grid">
+        <article class="vip-path reveal">
+          <h3>Percorso Tarocchi</h3>
+          <span class="vp-dur">2 mesi</span>
+        </article>
+        <article class="vip-path reveal">
+          <h3>Percorsi Ipnosi</h3>
+          <span class="vp-dur">3 o 6 mesi</span>
+        </article>
+        <article class="vip-path reveal">
+          <h3>Percorsi Ipnosi + Tarocchi</h3>
+          <span class="vp-dur">3 o 6 mesi</span>
+        </article>
+      </div>
+      <figure class="vip-badge reveal">
+        <img src="assets/foto/tessera_vip.png" alt="Tessera del Programma Azalea VIP" width="1536" height="1024" />
+      </figure>
+      <p class="vp-personal reveal"><strong>Ricorda:</strong> puoi sempre scegliere una seduta singola: ipnosi regressiva a 109 € oppure lettura dei Tarocchi a 49 €. Se desideri affrontare con continuità ciò che si ripete nella tua vita, approfondire la tua dimensione interiore e spirituale e lavorare verso un cambiamento più ampio, il mio consiglio è intraprendere un percorso. Offre un vantaggio rispetto agli incontri singoli e include l'accesso al Programma Azalea VIP, con contenuti e attenzioni riservati. Definiamo insieme la soluzione più adatta a te.</p>
+      <div style="text-align:center;margin-top:44px" class="reveal">
+        <a class="btn btn-gold" href="assets/documenti/Azalea_Percorsi_VIP_A4.pdf" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5"/><path d="M12 12v6M9.5 14.5L12 12l2.5 2.5"/></svg>
+          Scopri i Percorsi VIP (PDF)
+        </a>
+        <p class="vip-fine">Nella scheda trovi incontri, contenuti, prezzi e modalità di pagamento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" style="background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Video e storie</p>
+        <h2>Qualche informazione in più</h2>
+        <p>Sei video dal mio canale YouTube per conoscere meglio il mondo dell'ipnosi: cosa accade durante una seduta, le modalità online e in presenza e alcune interviste sul mio lavoro e sul libro. Cliccando, il video si apre direttamente su YouTube in una nuova finestra.</p>
+      </div>
+      <div class="video-grid">
+        <article class="video-item reveal">
+          <a class="yt-facade" href="https://www.youtube.com/watch?v=I4j4FDOASRE" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Si è coscienti in ipnosi?">
+            <img class="yt-thumb" src="assets/video/yt-I4j4FDOASRE.jpg" alt="" loading="lazy" width="480" height="360" />
+            <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M60 40l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M250 130l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M280 30l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".5"/></g></svg>
+            <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
+          </a>
+          <h3>Si è coscienti in ipnosi?</h3>
+          <p>Una delle domande più frequenti: cosa accade durante l'ipnosi e perché rimani presente e consapevole.</p>
+        </article>
+        <article class="video-item reveal">
+          <a class="yt-facade" href="https://www.youtube.com/watch?v=vnTVqug9nS4" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Ipnosi online o in presenza">
+            <img class="yt-thumb" src="assets/video/yt-vnTVqug9nS4.jpg" alt="" loading="lazy" width="480" height="360" />
+            <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M100 25l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M220 150l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M40 140l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
+            <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
+          </a>
+          <h3>Ipnosi online o in presenza</h3>
+          <p>Un confronto tra le due modalità, per aiutarti a scegliere quella più adatta a te.</p>
+        </article>
+        <article class="video-item reveal">
+          <a class="yt-facade" href="https://www.youtube.com/watch?v=eTz2kZvNmsE" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Scopri chi eri in una vita passata con l'ipnosi regressiva">
+            <img class="yt-thumb" src="assets/video/yt-eTz2kZvNmsE.jpg" alt="" loading="lazy" width="480" height="360" />
+            <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M160 30l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M60 150l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M290 100l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
+            <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
+          </a>
+          <h3>Scopri chi eri in una vita passata</h3>
+          <p>Un approfondimento sulle memorie delle vite passate e sull'esperienza dell'ipnosi regressiva.</p>
+        </article>
+        <article class="video-item reveal">
+          <a class="yt-facade" href="https://www.youtube.com/watch?v=4heckloX1Q0" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: La mia intervista a Radio Prima Rete">
+            <img class="yt-thumb" src="assets/video/yt-4heckloX1Q0.jpg" alt="" loading="lazy" width="480" height="360" />
+            <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M50 60l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M240 40l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M150 150l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
+            <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
+          </a>
+          <h3>Intervista a Radio Prima Rete</h3>
+          <p>La mia intervista in radio: racconto il mio lavoro tra ipnosi, Tarocchi ed esperienze.</p>
+        </article>
+        <article class="video-item reveal">
+          <a class="yt-facade" href="https://www.youtube.com/watch?v=olcJ1dcTiPM" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Ipnosi e Karma a Story Time — intervista completa">
+            <img class="yt-thumb" src="assets/video/yt-olcJ1dcTiPM.jpg" alt="" loading="lazy" width="480" height="360" />
+            <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M90 120l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M270 60l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M30 30l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
+            <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
+          </a>
+          <h3>Ipnosi e Karma — intervista completa</h3>
+          <p>L'intervista completa dedicata a «Ipnosi e Karma»: memorie delle vite passate, karma e possibilità di scelta.</p>
+        </article>
+        <article class="video-item reveal">
+          <a class="yt-facade" href="https://www.youtube.com/shorts/smlgiX4NhvY" target="_blank" rel="noopener noreferrer" aria-label="Guarda su YouTube: Il percorso di ipnosi">
+            <img class="yt-thumb" src="assets/video/yt-smlgiX4NhvY.jpg" alt="" loading="lazy" width="480" height="360" />
+            <svg class="stars" viewBox="0 0 320 180" aria-hidden="true"><g fill="#ece7f7"><path d="M70 35l1.6 3.8 3.8 1.6-3.8 1.6-1.6 3.8-1.6-3.8-3.8-1.6 3.8-1.6z" opacity=".5"/><path d="M240 140l1.4 3.2 3.2 1.4-3.2 1.4-1.4 3.2-1.4-3.2-3.2-1.4 3.2-1.4z" opacity=".45"/><path d="M285 55l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2z" opacity=".4"/></g></svg>
+            <span class="yt-play"><span class="disc"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><span>Guarda su YouTube</span></span>
+          </a>
+          <h3>Il percorso di ipnosi</h3>
+          <p>Un breve video per farti un'idea di com'è un percorso di ipnosi con me.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="libro">
+    <div class="container">
+      <div class="book-grid">
+        <div class="book-display reveal">
+          <div class="book">
+            <img src="assets/foto/libro-ipnosi-karma-azalea.jpg" alt="Copertina del libro «Ipnosi e Karma — Memorie delle vite passate» di Azalea" width="768" height="1038" />
+          </div>
+          <p class="book-caption">La copertina del libro</p>
+        </div>
+        <div class="book-body reveal">
+          <p class="rule" style="justify-content:flex-start">Il libro</p>
+          <h2>Ipnosi e Karma</h2>
+          <p>«Ipnosi e Karma — come l'ipnosi ti cambia la vita.» Risveglia il tuo potenziale, lascia andare chi non ti desidera.</p>
+          <p>Ti capita di ritrovarti sempre nelle stesse situazioni, ripetere dinamiche che vorresti lasciarti alle spalle o chiederti perché alcuni schemi continuino a ripresentarsi nella tua vita? E se ci fosse qualcosa di più profondo da comprendere? Questo libro è per chi sente il richiamo dell'anima e desidera dare un nuovo significato al proprio percorso.</p>
+          <p>«Ipnosi e Karma» è molto più di un libro: un romanzo che incontra la guida spirituale, un viaggio tra mente, cuore e coscienza, uno specchio in cui osservare ciò che l'anima sembra già conoscere.</p>
+          <details class="book-details">
+            <summary><span class="sum-plus" aria-hidden="true">+</span><span class="sum-label">Continua a leggere</span></summary>
+            <div class="book-details-body">
+              <p><strong>Cosa troverai tra queste pagine:</strong></p>
+              <ul>
+                <li>Le dinamiche dei legami karmici</li>
+                <li>Il senso nascosto delle relazioni ricorrenti</li>
+                <li>Come l'ipnosi regressiva illumina la tua storia animica</li>
+                <li>Perché attrai sempre lo stesso tipo di relazione</li>
+                <li>Come riconoscere e interrompere i cicli emotivi che ti tengono fermo/a</li>
+                <li>La via per riconoscere te stesso/a</li>
+                <li>Il contatto profondo con il mondo dei defunti</li>
+                <li>L'accesso intuitivo a messaggi di Angeli e Arcangeli</li>
+              </ul>
+              <p>Sono Virginia Cucchi, in arte Azalea: ipnotista, medium e mental coach. In queste pagine condivido la mia esperienza tra ipnosi regressiva, anime, relazioni e ricerca spirituale. Con un linguaggio diretto e ispirato, ti accompagno a esplorare il significato di ciò che vivi e a guardare la tua storia con occhi nuovi.</p>
+              <p>Un libro per chi desidera comprendere ciò che vive, riconoscere i cicli che si ripetono e aprirsi a nuove possibilità. Per chi vuole dare voce all'anima e ritrovare chiarezza, forza e direzione.</p>
+            </div>
+          </details>
+          <div class="book-ctas">
+            <a class="btn btn-primary" data-amazon href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v13a3 3 0 01-3 3H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+              Acquista su Amazon
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recensioni" style="background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Esperienze</p>
+        <h2>Storie di chi ha fatto il viaggio</h2>
+        <p>Le parole di chi ha scelto di vivere un'esperienza con me, anche partendo dalla curiosità o da qualche dubbio.</p>
+      </div>
+      <div class="reviews-slider reveal" id="reviewsSlider" role="region" aria-roledescription="carosello" aria-label="Recensioni dei miei clienti">
+        <div class="rs-frame">
+          <div class="rs-viewport">
+            <div class="rs-track" id="rsTrack">
+              <div class="rs-slide"><img src="assets/recensioni/image.jpg" alt="Recensione 1 di 17" width="452" height="640" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image%20%281%29.jpg" alt="Recensione 2 di 17" width="536" height="640" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image%20%282%29.jpg" alt="Recensione 3 di 17" width="486" height="637" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x615.jpg" alt="Recensione 4 di 17" width="768" height="615" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x622.jpg" alt="Recensione 5 di 17" width="768" height="622" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x630.jpg" alt="Recensione 6 di 17" width="768" height="630" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x666.jpg" alt="Recensione 7 di 17" width="768" height="666" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x678.jpg" alt="Recensione 8 di 17" width="768" height="678" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x727.jpg" alt="Recensione 9 di 17" width="768" height="727" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x733.jpg" alt="Recensione 10 di 17" width="768" height="733" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x740.jpg" alt="Recensione 11 di 17" width="768" height="740" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x745.jpg" alt="Recensione 12 di 17" width="768" height="745" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x768.jpg" alt="Recensione 13 di 17" width="768" height="768" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x777.jpg" alt="Recensione 14 di 17" width="768" height="777" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x807.jpg" alt="Recensione 15 di 17" width="768" height="807" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x846.jpg" alt="Recensione 16 di 17" width="768" height="846" loading="lazy" draggable="false" /></div>
+              <div class="rs-slide"><img src="assets/recensioni/image-768x976.jpg" alt="Recensione 17 di 17" width="768" height="976" loading="lazy" draggable="false" /></div>
+            </div>
+          </div>
+        </div>
+        <div class="rs-controls">
+          <button type="button" class="rs-btn" id="rsPrev" aria-label="Recensione precedente">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <p class="rs-counter" id="rsCounter" aria-live="polite">1 / 17</p>
+          <button type="button" class="rs-btn" id="rsNext" aria-label="Recensione successiva">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <p class="rs-hint">Puoi scorrere con un dito, usare le frecce sulla tastiera o i pulsanti qui sopra.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="rule">Il primo passo</p>
+        <h2>Contatti e videochiamata conoscitiva</h2>
+        <p>Il primo passo è una chiamata conoscitiva gratuita di 15 minuti: ci presentiamo, mi racconti cosa stai cercando e puoi farmi le tue prime domande. Non è una seduta e non comporta alcun impegno.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="info-cards reveal">
+          <div class="info-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.8-7-11a7 7 0 0114 0c0 5.2-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <div>
+              <h3>Studio di Fossombrone</h3>
+              <p><a href="https://maps.app.goo.gl/5KBFDHLUdZBh3DeX6" target="_blank" rel="noopener noreferrer">Piazza Togliatti 5<br />Fossombrone, Pesaro e Urbino (PU)</a><br />Su appuntamento</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M4 6h9a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2z"/></svg>
+            <div>
+              <h3>Videochiamata online</h3>
+              <p>Per la chiamata conoscitiva basta un luogo tranquillo e un telefono o un computer. Dura circa 15 minuti ed è gratuita.</p>
+              <p><a class="btn btn-ghost" data-video-call href="#" style="margin-top:10px;padding:10px 18px;font-size:.9rem">Prenota la chiamata conoscitiva gratuita</a></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.94L2 22l5.2-1.49A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 013.5 15.4 8.1 8.1 0 01-6.9-.43l-.4-.22-3.03.87.88-2.95-.24-.4A8.1 8.1 0 0112.04 3.8zm-3.3 4.1c-.2 0-.5.05-.76.34-.27.3-1.02 1-1.02 2.44 0 1.44 1.05 2.83 1.2 3.03.14.19 2 3.24 4.96 4.4 2.45.97 2.95.78 3.48.73.53-.05 1.71-.7 1.95-1.37.24-.68.24-1.26.17-1.38-.07-.12-.27-.19-.56-.34-.3-.14-1.71-.84-1.97-.94-.27-.1-.46-.14-.66.15-.19.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.29-.02-.45.13-.6.13-.13.3-.34.44-.51.15-.17.2-.29.3-.49.1-.19.05-.36-.02-.51-.07-.15-.64-1.56-.88-2.13-.23-.56-.47-.49-.64-.5l-.62-.02z"/></svg>
+            <div>
+              <h3>WhatsApp</h3>
+              <p>Scrivi direttamente, anche solo per una prima domanda.<br /><a data-whatsapp href="#">Scrivimi su WhatsApp</a></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:azaleaipnotista@gmail.com">azaleaipnotista@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Scrivimi due righe</h3>
+            <p class="form-hint">Raccontami brevemente cosa stai cercando: ti ricontatterò per concordare la chiamata conoscitiva gratuita di 15 minuti.</p>
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Nome *</label>
+                <input type="text" id="f-name" name="name" autocomplete="name" required />
+                <p class="error" id="err-name">Inserisci il tuo nome.</p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email *</label>
+                <input type="email" id="f-email" name="email" autocomplete="email" required />
+                <p class="error" id="err-email">Inserisci un indirizzo email valido.</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-topic">Interesse</label>
+              <select id="f-topic" name="topic">
+                <option value="regressione">Seduta singola di ipnosi regressiva</option>
+                <option value="tarocchi">Lettura dei Tarocchi</option>
+                <option value="vip">Percorsi e Programma VIP</option>
+                <option value="libro">Il libro «Ipnosi e Karma»</option>
+                <option value="altro">Altro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-msg">Messaggio *</label>
+              <textarea id="f-msg" name="message" required></textarea>
+              <p class="error" id="err-msg">Scrivi un messaggio di almeno 10 caratteri.</p>
+            </div>
+            <label class="consent" id="consent-wrap">
+              <span class="consent-box"><input type="checkbox" id="f-privacy" name="privacy" required /> Acconsento al trattamento dei miei dati per essere ricontattata/o, come descritto nella Privacy Policy. *</span>
+              <span class="error" id="err-privacy">Serve il tuo consenso per procedere.</span>
+            </label>
+            <button class="btn btn-primary" type="submit" style="width:100%">
+              Invia la richiesta
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+            </button>
+            <p class="form-foot-note">I campi contrassegnati con * sono obbligatori. L'invio avviene tramite il tuo programma di posta: nessun dato viene salvato o trasmesso a server esterni.</p>
+            <div class="direct-contact">
+              <p>Nessuna app per la posta a portata di mano? Puoi contattarmi direttamente:</p>
+              <div class="direct-contact-links">
+                <a class="btn btn-gold" data-whatsapp href="#">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.94L2 22l5.2-1.49A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 013.5 15.4 8.1 8.1 0 01-6.9-.43l-.4-.22-3.03.87.88-2.95-.24-.4A8.1 8.1 0 0112.04 3.8zm-3.3 4.1c-.2 0-.5.05-.76.34-.27.3-1.02 1-1.02 2.44 0 1.44 1.05 2.83 1.2 3.03.14.19 2 3.24 4.96 4.4 2.45.97 2.95.78 3.48.73.53-.05 1.71-.7 1.95-1.37.24-.68.24-1.26.17-1.38-.07-.12-.27-.19-.56-.34-.3-.14-1.71-.84-1.97-.94-.27-.1-.46-.14-.66.15-.19.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.29-.02-.45.13-.6.13-.13.3-.34.44-.51.15-.17.2-.29.3-.49.1-.19.05-.36-.02-.51-.07-.15-.64-1.56-.88-2.13-.23-.56-.47-.49-.64-.5l-.62-.02z"/></svg>
+                  Scrivimi su WhatsApp
+                </a>
+                <a class="btn btn-gold" href="mailto:azaleaipnotista@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                  Scrivimi via email
+                </a>
+              </div>
+            </div>
+          </form>
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg>
+            <h3>Grazie, la richiesta è pronta!</h3>
+            <p>Si è aperto il tuo programma di posta con il messaggio già compilato: ti basta premere «Invia». Se non si è aperto, usa il pulsante qui sotto o scrivimi su WhatsApp.</p>
+            <a class="btn btn-ghost" id="resendMail" href="mailto:azaleaipnotista@gmail.com" hidden style="margin-top:8px">Apri di nuovo l'email precompilata</a>
+            <a class="btn btn-ghost" data-whatsapp href="#" style="margin-top:8px">Scrivimi su WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="Azalea, torna all'inizio">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="rgba(177,140,240,.4)" stroke-width="1"/><path transform="translate(8.2,16)" fill="#c9a86a" d="M0,-3.5 A3.5,3.5 0 0 1 0,3.5 A1.9,3.5 0 0 0 0,-3.5 Z"/><circle cx="16" cy="16" r="4.4" fill="#e6cf9a"/><path transform="translate(23.8,16)" fill="#c9a86a" d="M0,-3.5 A3.5,3.5 0 0 0 0,3.5 A1.9,3.5 0 0 1 0,-3.5 Z"/></svg>
+          <span class="brand-name">Azalea<small>Ipnotista · Medium</small></span>
+        </a>
+        <p style="margin-top:16px">Ipnosi regressiva alle vite passate, esplorazione della dimensione spirituale, medium e lettura dei Tarocchi, a Fossombrone (PU) e online da tutta Italia. Esperienze individuali guidate con attenzione, rispetto e riservatezza.</p>
+        <div class="footer-social">
+          <a data-social="facebook" href="#" target="_blank" rel="noopener noreferrer" aria-label="Pagina Facebook di Azalea">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.6 1.6-1.6h1.4V4.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4V11H7.7v3h2.4v7h3.4z"/></svg>
+          </a>
+          <a data-social="instagram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram di Azalea">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a data-social="tiktok" href="#" target="_blank" rel="noopener noreferrer" aria-label="TikTok di Azalea">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.5 3.9 3.8v3c-1.5 0-2.9-.5-3.9-1.2v5.7c0 3.4-2.5 5.8-5.7 5.8-3.2 0-5.7-2.5-5.7-5.7 0-3.4 2.9-5.9 6.3-5.6v3.1c-1.7-.4-3.2.7-3.2 2.5 0 1.5 1.2 2.6 2.6 2.6 1.6 0 2.7-1.2 2.7-2.9V3h3z"/></svg>
+          </a>
+          <a data-social="youtube" href="#" target="_blank" rel="noopener noreferrer" aria-label="Canale YouTube di Azalea">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2 26 26 0 002 12a26 26 0 00.4 4.8 2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8A26 26 0 0022 12a26 26 0 00-.4-4.8zM10 15V9l5.2 3z"/></svg>
+          </a>
+          <a data-whatsapp href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp di Azalea">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.94L2 22l5.2-1.49A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 013.5 15.4 8.1 8.1 0 01-6.9-.43l-.4-.22-3.03.87.88-2.95-.24-.4A8.1 8.1 0 0112.04 3.8zm-3.3 4.1c-.2 0-.5.05-.76.34-.27.3-1.02 1-1.02 2.44 0 1.44 1.05 2.83 1.2 3.03.14.19 2 3.24 4.96 4.4 2.45.97 2.95.78 3.48.73.53-.05 1.71-.7 1.95-1.37.24-.68.24-1.26.17-1.38-.07-.12-.27-.19-.56-.34-.3-.14-1.71-.84-1.97-.94-.27-.1-.46-.14-.66.15-.19.29-.75.94-.92 1.13-.17.2-.34.22-.63.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.29-.02-.45.13-.6.13-.13.3-.34.44-.51.15-.17.2-.29.3-.49.1-.19.05-.36-.02-.51-.07-.15-.64-1.56-.88-2.13-.23-.56-.47-.49-.64-.5l-.62-.02z"/></svg>
+          </a>
+          <a href="mailto:azaleaipnotista@gmail.com" aria-label="Email di Azalea">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Esplora</h4>
+        <ul>
+        <li><a href="#chi-e">Chi sono</a></li>
+          <li><a href="#ipnosi">Ipnosi regressiva</a></li>
+          <li><a href="#sedute">In presenza e online</a></li>
+          <li><a href="#vip">Percorsi VIP</a></li>
+          <li><a href="#video">Video e storie</a></li>
+          <li><a href="#libro">Il libro</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informazioni</h4>
+        <ul>
+          <li><a href="assets/documenti/Azalea_Percorsi_VIP_A4.pdf" target="_blank" rel="noopener noreferrer">Scheda Percorsi VIP (PDF)</a></li>
+          <li><button type="button" data-dialog-open="privacyDialog">Privacy Policy</button></li>
+          <li><button type="button" data-dialog-open="legalDialog">Avviso legale</button></li>
+          <li><button type="button" data-cookie-open>Gestione cookie</button></li>
+          <li><a href="#home">Torna in cima</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-disclaimer"><strong>Disclaimer:</strong> l'ipnosi regressiva e la consultazione dei Tarocchi sono esperienze di crescita personale e non costituiscono attività mediche, psicologiche o psicoterapeutiche: non sostituiscono in alcun modo pareri, diagnosi o trattamenti di professionisti sanitari e, in presenza di disturbi fisici o psicologici, è consigliabile rivolgersi al medico o a uno psicoterapeuta. Puoi interrompere ogni seduta in qualsiasi momento: sei sempre tu ad avere il controllo. Le esperienze descritte sono personali: risultati ed effetti possono variare da persona a persona e nessun esito specifico può essere garantito.</p>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Azalea — Ipnotista e Medium · Fossombrone (PU)</p>
+      <div class="footer-legal">
+        <button type="button" data-dialog-open="privacyDialog">Privacy Policy</button>
+        <button type="button" data-dialog-open="legalDialog">Avviso legale</button>
+        <button type="button" data-cookie-open>Gestione cookie</button>
+        <a href="mailto:azaleaipnotista@gmail.com">azaleaipnotista@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="cookie-fab" id="cookieFab" data-cookie-open aria-label="Preferenze sui cookie" title="Preferenze sui cookie" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 4 4 0 0 1-4.5-4.5A4 4 0 0 1 12 3z"/><circle cx="9" cy="10" r=".7" fill="currentColor" stroke="none"/><circle cx="13.5" cy="13.5" r=".7" fill="currentColor" stroke="none"/><circle cx="8.5" cy="14.5" r=".7" fill="currentColor" stroke="none"/></svg>
+</button>
+
+<aside class="cookie-banner" id="cookieBanner" aria-labelledby="cookieTitle" hidden>
+  <h3 id="cookieTitle">Un piccolo avviso sui cookie</h3>
+  <p>Questo sito non utilizza cookie di profilazione né strumenti di tracciamento: la tua scelta viene ricordata nell'archiviazione locale del browser. Tutti i contenuti, comprese le anteprime dei video, sono ospitati direttamente su questo sito: quando clicchi su un video, questo si apre su YouTube in una nuova finestra. Per saperne di più, consulta la <button type="button" class="linklike" data-dialog-open="privacyDialog">Privacy Policy</button>.</p>
+  <div class="cookie-actions">
+    <button type="button" class="btn btn-gold" data-cookie-accept="accepted">Accetta</button>
+    <button type="button" class="btn btn-ghost" data-cookie-accept="essential">Solo necessari</button>
+  </div>
+</aside>
+
+<dialog class="privacy-dialog" id="privacyDialog" aria-labelledby="privacyTitle">
+  <div class="dialog-head">
+    <h3 id="privacyTitle">Privacy Policy</h3>
+    <button class="dialog-close" data-dialog-close type="button" aria-label="Chiudi finestra">✕</button>
+  </div>
+  <div class="dialog-body">
+    <p>La presente Privacy Policy descrive come tratto i dati personali raccolti tramite questo sito, nel rispetto del Regolamento UE 2016/679 (GDPR).</p>
+    <h4>Dati trattati e finalità</h4>
+    <p>Il modulo di contatto raccoglie nome, indirizzo email e contenuto del messaggio, allo scopo di ricontattarti per concordare la chiamata conoscitiva. Al momento dell'invio il modulo prepara un messaggio nel tuo programma di posta elettronica (mailto): i dati non transitano attraverso server esterni tramite il modulo, non vengono ceduti a terzi né utilizzati per finalità commerciali non richieste.</p>
+    <h4>Conservazione</h4>
+    <p>I dati sono conservati solo per il tempo necessario a gestire la richiesta e, ove applicabili, per i periodi previsti dagli obblighi di legge.</p>
+    <h4>Tuoi diritti</h4>
+    <p>Puoi esercitare in qualsiasi momento i diritti di accesso, rettifica, cancellazione e opposizione scrivendo a <a href="mailto:azaleaipnotista@gmail.com">azaleaipnotista@gmail.com</a>.</p>
+    <h4>Cookie e servizi di terze parti</h4>
+    <ul>
+      <li>Le anteprime dei video sono ospitate direttamente su questo sito; cliccando, il video si apre direttamente su YouTube in una nuova finestra, senza riproduzione incorporata. Durante la navigazione, i contenuti video non vengono quindi caricati direttamente da YouTube.</li>
+      <li>Il sito non utilizza cookie di profilazione né strumenti di tracciamento pubblicitario; la scelta fatta nel banner viene ricordata nell'archiviazione locale del browser.</li>
+    </ul>
+  </div>
+</dialog>
+
+<dialog class="privacy-dialog" id="legalDialog" aria-labelledby="legalTitle">
+  <div class="dialog-head">
+    <h3 id="legalTitle">Avviso Legale</h3>
+    <button class="dialog-close" data-dialog-close type="button" aria-label="Chiudi finestra">✕</button>
+  </div>
+  <div class="dialog-body">
+    <p>I contenuti di questo sito hanno finalità informative e divulgative sulla mia attività: ipnosi regressiva, consultazione dei Tarocchi e percorsi di crescita personale.</p>
+    <h4>Natura del servizio</h4>
+    <p>L'ipnosi regressiva e la consultazione dei Tarocchi non costituiscono attività mediche, psicologiche o psicoterapeutiche e non sostituiscono in alcun modo pareri, diagnosi o trattamenti di professionisti sanitari. In presenza di disturbi fisici o psicologici è consigliabile rivolgersi al medico o a uno psicoterapeuta.</p>
+    <h4>Responsabilità</h4>
+    <p>Le esperienze descritte sono personali: risultati ed effetti possono variare da persona a persona e nessun esito specifico può essere garantito. La partecipazione alle sedute implica la consapevolezza della loro natura esperienziale.</p>
+    <h4>Contenuti e testimonianze</h4>
+    <p>Testimonianze e contenuti presentati sono pubblicati in forma sintetica; sono riportati solo contributi condivisi con il consenso delle persone coinvolte, nel rispetto della loro riservatezza.</p>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+
+  var CONFIG = {
+    whatsappNumber: "393317170994",
+    whatsappMessage: "Ciao Azalea! Vorrei informazioni sulle sedute di ipnosi regressiva.",
+    social: {
+      facebook: "https://www.facebook.com/p/Azalea-Ipnotista-Fossombrone-61551000698735/",
+      instagram: "https://www.instagram.com/azalea_ipnotista_coach",
+      tiktok: "https://www.tiktok.com/@azalea_ipnotista_coach",
+      youtube: "https://www.youtube.com/@AzaleaIpnotistaMedium"
+    },
+    amazonUrl: "https://www.amazon.it/IPNOSI-KARMA-COME-LIPNOSI-CAMBIA/dp/B0FDVP58BW",
+    videoCallLink: ""
+  };
+
+  var yt = CONFIG.whatsappNumber ? "https://wa.me/" + CONFIG.whatsappNumber.replace(/[^0-9]/g, "") : "";
+  if (CONFIG.whatsappMessage) yt += "?text=" + encodeURIComponent(CONFIG.whatsappMessage);
+
+  document.querySelectorAll("[data-whatsapp]").forEach(function (el) {
+    if (yt) { el.setAttribute("href", yt); el.setAttribute("target", "_blank"); el.setAttribute("rel", "noopener noreferrer"); }
+    else { el.setAttribute("aria-disabled", "true"); }
+  });
+
+  document.querySelectorAll("[data-social]").forEach(function (el) {
+    var url = CONFIG.social[el.getAttribute("data-social")];
+    if (url) { el.setAttribute("href", url); }
+    else { el.setAttribute("aria-disabled", "true"); el.style.opacity = ".5"; el.addEventListener("click", function (e) { e.preventDefault(); }); }
+  });
+
+  document.querySelectorAll("[data-amazon]").forEach(function (el) {
+    if (CONFIG.amazonUrl) { el.setAttribute("href", CONFIG.amazonUrl); }
+    else {
+      el.setAttribute("aria-disabled", "true");
+      el.addEventListener("click", function (e) { e.preventDefault(); });
+      var note = document.querySelector("[data-amazon-note]");
+      if (note) note.hidden = false;
+    }
+  });
+
+  document.querySelectorAll("[data-video-call]").forEach(function (el) {
+    if (CONFIG.videoCallLink) {
+      el.setAttribute("href", CONFIG.videoCallLink);
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    } else { el.setAttribute("href", "#contatti"); el.addEventListener("click", function () {
+      var f = document.getElementById("f-msg");
+      if (f) { f.value = "Buongiorno, vorrei prenotare la chiamata conoscitiva gratuita."; f.focus(); }
+    }); }
+  });
+
+  var header = document.getElementById("siteHeader");
+  var onScroll = function () { header.classList.toggle("is-scrolled", window.scrollY > 8); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  var toggle = document.getElementById("navToggle");
+  var nav = document.getElementById("mainNav");
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Chiudi il menu di navigazione" : "Apri il menu di navigazione");
+  });
+  nav.addEventListener("click", function (e) {
+    if (e.target.closest("a")) {
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+    }
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && nav.classList.contains("is-open")) {
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.focus();
+    }
+  });
+
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if ("IntersectionObserver" in window && !reduced) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  var track = document.getElementById("rsTrack");
+  if (track) {
+    var slides = track.children;
+    var total = slides.length;
+    var cur = 0;
+    var counterEl = document.getElementById("rsCounter");
+    var sliderEl = document.getElementById("reviewsSlider");
+    var viewport = document.querySelector(".rs-viewport");
+    var autoOK = !reduced;
+    var userStopped = false;
+    var timer = null;
+    var render = function () {
+      track.style.transform = "translateX(-" + (cur * 100) + "%)";
+      if (counterEl) counterEl.textContent = (cur + 1) + " / " + total;
+      for (var s = 0; s < total; s++) slides[s].setAttribute("aria-hidden", s === cur ? "false" : "true");
+    };
+    var move = function (step) { cur = (cur + step + total) % total; render(); };
+    var stopAuto = function () { if (timer) { clearInterval(timer); timer = null; } };
+    var startAuto = function () { if (autoOK && !userStopped && !timer) timer = setInterval(function () { move(1); }, 5000); };
+    var manual = function (step) { userStopped = true; stopAuto(); move(step); };
+    document.getElementById("rsPrev").addEventListener("click", function () { manual(-1); });
+    document.getElementById("rsNext").addEventListener("click", function () { manual(1); });
+    if (sliderEl) {
+      sliderEl.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowLeft") { e.preventDefault(); manual(-1); }
+        if (e.key === "ArrowRight") { e.preventDefault(); manual(1); }
+      });
+      sliderEl.addEventListener("mouseenter", stopAuto);
+      sliderEl.addEventListener("mouseleave", startAuto);
+      sliderEl.addEventListener("focusin", stopAuto);
+      sliderEl.addEventListener("focusout", startAuto);
+    }
+    if (viewport) {
+      var x0 = null;
+      viewport.addEventListener("pointerdown", function (e) { x0 = e.clientX; stopAuto(); });
+      viewport.addEventListener("pointerup", function (e) {
+        if (x0 === null) return;
+        var dx = e.clientX - x0;
+        x0 = null;
+        if (Math.abs(dx) > 40) { userStopped = true; move(dx < 0 ? 1 : -1); }
+        startAuto();
+      });
+      viewport.addEventListener("pointercancel", function () { x0 = null; startAuto(); });
+    }
+    if ("IntersectionObserver" in window && sliderEl) {
+      var sliderIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { startAuto(); } else { stopAuto(); } });
+      }, { threshold: 0.3 });
+      sliderIO.observe(sliderEl);
+    } else { startAuto(); }
+    render();
+  }
+
+  var form = document.getElementById("contactForm");
+  var success = document.getElementById("formSuccess");
+  var setErr = function (input, on) {
+    var f = input.closest(".field") || input.closest(".consent");
+    if (f) f.classList.toggle("has-error", on);
+  };
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("f-name");
+    var email = document.getElementById("f-email");
+    var msg = document.getElementById("f-msg");
+    var privacy = document.getElementById("f-privacy");
+    var ok = true;
+    if (!name.value.trim()) { setErr(name, true); ok = false; } else setErr(name, false);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) { setErr(email, true); ok = false; } else setErr(email, false);
+    if (msg.value.trim().length < 10) { setErr(msg, true); ok = false; } else setErr(msg, false);
+    if (!privacy.checked) { setErr(privacy, true); ok = false; } else setErr(privacy, false);
+    if (!ok) {
+      var firstErr = form.querySelector(".has-error input, .has-error textarea");
+      if (firstErr) firstErr.focus();
+      return;
+    }
+    var topicSel = document.getElementById("f-topic");
+    var topicLabel = topicSel.options[topicSel.selectedIndex].text;
+    var subject = "Richiesta dal sito — " + topicLabel;
+    var bodyLines = "Nome: " + name.value.trim() + "\nEmail: " + email.value.trim() + "\nInteresse: " + topicLabel + "\n\nMessaggio:\n" + msg.value.trim();
+    var mailto = "mailto:azaleaipnotista@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyLines);
+    var resend = document.getElementById("resendMail");
+    if (resend) { resend.setAttribute("href", mailto); resend.hidden = false; }
+    form.classList.add("is-hidden");
+    success.classList.add("is-visible");
+    window.location.href = mailto;
+    success.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+  });
+  ["f-name", "f-email", "f-msg", "f-privacy"].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener("input", function () { setErr(el, false); });
+  });
+
+  document.querySelectorAll("[data-dialog-open]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var d = document.getElementById(btn.getAttribute("data-dialog-open"));
+      if (d && typeof d.showModal === "function") d.showModal();
+    });
+  });
+  document.querySelectorAll("[data-dialog-close]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var d = btn.closest("dialog");
+      if (d) d.close();
+    });
+  });
+  document.querySelectorAll("dialog.privacy-dialog").forEach(function (d) {
+    d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+  });
+
+  var bookDetails = document.querySelector(".book-details");
+  if (bookDetails) {
+    var sumLabel = bookDetails.querySelector(".sum-label");
+    var sumPlus = bookDetails.querySelector(".sum-plus");
+    bookDetails.addEventListener("toggle", function () {
+      if (sumLabel) sumLabel.textContent = bookDetails.open ? "Mostra meno" : "Continua a leggere";
+      if (sumPlus) sumPlus.textContent = bookDetails.open ? "\u2013" : "+";
+    });
+  }
+
+  var cookieBanner = document.getElementById("cookieBanner");
+  var cookieFab = document.getElementById("cookieFab");
+  if (cookieBanner) {
+    var COOKIE_KEY = "azaleaCookieChoice";
+    var openCookieBanner = function () {
+      cookieBanner.hidden = false;
+      if (cookieFab) cookieFab.hidden = true;
+    };
+    var closeCookieBanner = function () {
+      cookieBanner.hidden = true;
+      if (cookieFab) cookieFab.hidden = false;
+    };
+    var storedChoice = null;
+    try { storedChoice = localStorage.getItem(COOKIE_KEY); } catch (e) {}
+    if (storedChoice) { closeCookieBanner(); } else { openCookieBanner(); }
+    document.querySelectorAll("[data-cookie-accept]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        try { localStorage.setItem(COOKIE_KEY, btn.getAttribute("data-cookie-accept")); } catch (e) {}
+        closeCookieBanner();
+      });
+    });
+    document.querySelectorAll("[data-cookie-open]").forEach(function (btn) {
+      btn.addEventListener("click", openCookieBanner);
+    });
+  }
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+})();
+</script>
+
+</body>
+</html>
