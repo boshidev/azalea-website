@@ -1,0 +1,42 @@
+# robots.txt — https://azaleaipnotista.it
+
+# Tutti i crawler sono benvenuti
+User-agent: *
+Allow: /
+
+# Motori di ricerca
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawler AI e motori generativi — esplicitamente consentiti
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://azaleaipnotista.it/sitemap.xml
